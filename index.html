@@ -1,0 +1,1603 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta name="format-detection" content="telephone=no">
+    <meta name="author" content="Nasir Hussain">
+    <meta name="robots" content="index, follow">
+    <meta name="googlebot" content="index, follow">
+    <meta name="bingbot" content="index, follow">
+
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-40DJHJJDH0"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        gtag('js', new Date());
+        gtag('config', 'G-40DJHJJDH0');
+    </script>
+
+    <title>Download Any Website – Free AI Website Cloning Software & Editor | CloneAnyWebsite</title>
+    <meta name="description" content="Free website cloner & AI editor. Clone any website, edit with AI, inspect code, download full ZIP. Perfect for web design inspiration, learning, and rapid prototyping. No coding required.">
+    
+
+    <link rel="icon" type="image/png" sizes="32x32" href="https://cloneanyweb.site/favicon/favicon-32x32.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="https://cloneanyweb.site/favicon/apple-touch-icon-180x180.png">
+    <link rel="manifest" href="https://cloneanyweb.site/favicon/site.webmanifest">
+    <link rel="shortcut icon" href="https://cloneanyweb.site/favicon/favicon.ico">
+    <meta name="theme-color" content="#4f46e5">
+
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://cloneanyweb.site/">
+    <meta property="og:title" content="Clone Any Website Instantly with AI | CloneAnyWeb">
+    <meta property="og:description" content="Clone any website instantly with AI. Edit content visually, inspect code, and download a full ZIP with assets.">
+    <meta property="og:image" content="https://cloneanyweb.site/social-preview.jpg">
+    <meta property="og:site_name" content="CloneAnyWeb">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="CloneAnyWeb.site – AI Website Cloner & Editor">
+    <meta name="twitter:description" content="Clone, edit, and download any website with AI-powered tools.">
+    <meta name="twitter:image" content="https://cloneanyweb.site/social-preview.jpg">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Epilogue:wght@400;600;800&family=Plus+Jakarta+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@simonwep/pickr/dist/themes/nano.min.css"/>
+    <script defer src="https://cdn.jsdelivr.net/npm/@simonwep/pickr/dist/pickr.min.js"></script>
+    <script defer src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js" crossorigin="anonymous"></script>
+    <script defer src="https://cdnjs.cloudflare.com/ajax/libs/ace/1.4.12/ace.js" crossorigin="anonymous"></script>
+    <script defer src="https://cdnjs.cloudflare.com/ajax/libs/ace/1.4.12/mode-html.js" crossorigin="anonymous"></script>
+    <script defer src="https://cdnjs.cloudflare.com/ajax/libs/ace/1.4.12/theme-monokai.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cloneanyweb.site/styles.css">
+</head>
+
+<body>
+    <div id="toastNotification">
+        <i class="fa-solid fa-check-circle"></i>
+        <span id="toastMessage">Copied!</span>
+    </div>
+
+    <div id="mainPage">
+        <nav>
+            <div class="nav-container">
+                <div class="nav-inner">
+                    <a href="https://cloneanyweb.site/" class="logo">Cloners Ai<span></span></a>
+                   <div class="nav-links">
+        <a href="https://cloneanyweb.site/dashboard.php" id="navDashboardBtn" style="display:none;color:var(--accent);font-weight:600;">
+            Dashboard
+        </a>
+        <a href="https://cloneanyweb.site/create.html">Create</a>
+                        <a href="https://cloneanyweb.site/public/pricing.html">Pricing</a>
+                        <a href="https://cloneanyweb.site/public/contact.html">Contact</a>
+                        <button class="nav-user-btn" id="navUserBtn" style="display:none;" onclick="toggleUserDropdown(event)">
+                            <img class="nav-user-avatar" id="navUserAvatar" src="" alt="" />
+                            <span class="nav-user-name" id="navUserName"></span>
+                            <i class="fa-solid fa-chevron-down nav-user-arrow"></i>
+                            <span class="crown-badge" id="navCrownBadge" style="display:none;"><i class="fa-solid fa-crown"></i></span>
+                        </button>
+                        <a href="#" class="nav-cta" id="navSignInBtn" onclick="openLoginModal();return false;">Sign in</a>
+                    </div>
+                    <button class="ham-btn" id="hamBtn" aria-label="Menu">
+                        <span class="ham-line"></span><span class="ham-line"></span><span class="ham-line"></span>
+                    </button>
+                </div>
+            </div>
+            <div class="nav-dropdown" id="navDropdown">
+                <div class="nav-dropdown-inner">
+                    <a href="https://cloneanyweb.site/dashboard.php" class="nav-link" id="ddDashboardBtn" style="display:none;">
+        <span class="nav-link-icon">Dashboard
+    </a>
+    <a href="https://cloneanyweb.site/create.html" class="nav-link"><span class="nav-link-icon"><i class="fa-solid fa-gears"></i></span>Create</a>
+                    <a href="https://cloneanyweb.site/public/pricing.html" class="nav-link"><span class="nav-link-icon"><i class="fa-solid fa-tag"></i></span>Pricing</a>
+                    <a href="https://cloneanyweb.site/public/contact.html" class="nav-link"><span class="nav-link-icon"><i class="fa-solid fa-envelope"></i></span>Contact</a>
+                    <div class="nav-divider"></div>
+                    <a href="https://cloneanyweb.site/public/privacy.html" class="nav-link"><span class="nav-link-icon"><i class="fa-solid fa-lock"></i></span>Privacy Policy</a>
+                    <a href="https://cloneanyweb.site/public/terms.html" class="nav-link"><span class="nav-link-icon"><i class="fa-solid fa-file-contract"></i></span>Terms of Service</a>
+                    <a href="https://cloneanyweb.site/public/refund.html" class="nav-link"><span class="nav-link-icon"><i class="fa-solid fa-rotate-left"></i></span>Refund Policy</a>
+                    <div class="nav-divider"></div>
+                    <a href="#" class="nav-link" id="ddSignInBtn" onclick="openLoginModal();return false;">
+                        <span class="nav-link-icon">
+                            <svg width="16" height="16" viewBox="0 0 18 18" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M17.64 9.2c0-.637-.057-1.251-.164-1.84H9v3.481h4.844c-.209 1.125-.843 2.078-1.796 2.716v2.259h2.908c1.702-1.567 2.684-3.875 2.684-6.615z" fill="#4285F4"/>
+                                <path d="M9 18c2.43 0 4.467-.806 5.956-2.184l-2.908-2.259c-.806.54-1.837.86-3.048.86-2.344 0-4.328-1.584-5.036-3.711H.957v2.332C2.438 15.983 5.482 18 9 18z" fill="#34A853"/>
+                                <path d="M3.964 10.706A5.41 5.41 0 0 1 3.682 9c0-.593.102-1.17.282-1.706V4.962H.957A8.996 8.996 0 0 0 0 9c0 1.452.348 2.827.957 4.038l3.007-2.332z" fill="#FBBC05"/>
+                                <path d="M9 3.58c1.321 0 2.508.454 3.44 1.345l2.582-2.58C13.463.891 11.426 0 9 0 5.482 0 2.438 2.017.957 4.962L3.964 6.294C4.672 4.169 6.656 3.58 9 3.58z" fill="#EA4335"/>
+                            </svg>
+                        </span>Sign in with Google
+                    </a>
+                    <div class="nav-link nav-user-mobile" id="ddUserRow" style="display:none;">
+                        <div style="position:relative;">
+                            <img class="dd-user-avatar" id="ddUserAvatar" src="" alt=""/>
+                            <span class="dd-crown-badge" id="ddCrownBadge" style="display:none;"><i class="fa-solid fa-crown"></i></span>
+                        </div>
+                        <div>
+                            <div class="dd-user-name" id="ddUserName"></div>
+                            <div class="dd-user-email" id="ddUserEmail"></div>
+                        </div>
+                        <button class="dd-open-profile" onclick="openUserPanel();document.getElementById('navDropdown').classList.remove('open');"><i class="fa-solid fa-user-circle"></i></button>
+                    </div>
+                    <div class="nav-divider"></div>
+                    <div class="nav-badge-row"><span class="nav-badge" style="background:rgba(0,255,204,.2);color:var(--accent);padding:4px 12px;border-radius:20px;font-size:.7rem;">AI · Powered</span><span style="font-size:.7rem;color:var(--muted2);">Qwen3-Coder</span></div>
+                </div>
+            </div>
+        </nav>
+
+        <div id="userDropdown">
+            <div class="udrop-user">
+                <div style="position:relative;">
+                    <img class="udrop-avatar" id="udropAvatar" src="" alt=""/>
+                    <span class="udrop-crown-badge" id="udropCrownBadge" style="display:none;"><i class="fa-solid fa-crown"></i></span>
+                </div>
+                <div style="min-width:0;">
+                    <div class="udrop-name" id="udropName"></div>
+                    <div class="udrop-email" id="udropEmail"></div>
+                </div>
+            </div>
+            <div class="udrop-stats">
+                <div class="udrop-stat"><span class="udrop-stat-num" id="udropClones">0</span><span class="udrop-stat-label">Clones</span></div>
+                <div class="udrop-stat"><span class="udrop-stat-num" id="udropEdits">0</span><span class="udrop-stat-label">Edits</span></div>
+                <div class="udrop-stat"><span class="udrop-stat-num" id="udropAI">0</span><span class="udrop-stat-label">AI</span></div>
+            </div>
+            <div class="udrop-quota">
+                <div class="udrop-quota-row">
+                    <div class="udrop-quota-info"><span class="udrop-quota-label">Fetches</span><span class="udrop-quota-count" id="udropFetchCount">-/-</span></div>
+                    <div class="udrop-quota-bar-wrap"><div class="udrop-quota-bar" id="udropFetchBar" style="background:var(--accent);"></div></div>
+                </div>
+                <div class="udrop-quota-row">
+                    <div class="udrop-quota-info"><span class="udrop-quota-label">Live Edits</span><span class="udrop-quota-count" id="udropEditCount">-/-</span></div>
+                    <div class="udrop-quota-bar-wrap"><div class="udrop-quota-bar" id="udropEditBar" style="background:#7c3aed;"></div></div>
+                </div>
+                <div class="udrop-quota-row">
+                    <div class="udrop-quota-info"><span class="udrop-quota-label">AI Edits</span><span class="udrop-quota-count" id="udropAICount">-/-</span></div>
+                    <div class="udrop-quota-bar-wrap"><div class="udrop-quota-bar" id="udropAIBar" style="background:var(--ai);"></div></div>
+                </div>
+            </div>
+            <button class="udrop-item" onclick="openUserPanel();closeUserDropdown();"><i class="fa-solid fa-user-circle"></i> My Profile</button>
+            <a href="https://cloneanyweb.site/public/pricing.html" class="udrop-item"><i class="fa-solid fa-tag"></i> Upgrade Plan</a>
+            <button class="udrop-item udrop-logout" onclick="doLogout()"><i class="fa-solid fa-right-from-bracket"></i> Sign Out</button>
+        </div>
+
+        <section class="page-inner">
+            <div class="hero">
+                <div class="hero-tag"><span class="dot-pulse"></span>Now with AI Website Editor <i class="fa-solid fa-wand-magic-sparkles" style="font-size:.75rem;"></i></div>
+                <h1>Clone <em>Any Website</em><span class="h1-sub">Edit it. Own it. Download it.</span></h1>
+                <p class="hero-desc">The most powerful free website Copier. Paste any URL — fetch the full site, edit with AI, do live editing, and download a complete ZIP with all assets.</p>
+                <div class="input-section">
+                    <div class="input-wrap">
+                        <span class="url-prefix"><i class="fa-solid fa-link"></i></span>
+                        <input id="urlInput" type="url" placeholder="https://any-website.com" autocomplete="off" spellcheck="false"/>
+                        <button id="fetchBtn"><i class="fa-solid fa-bolt"></i> Fetch Site</button>
+                    </div>
+                    <div class="fetch-options">
+                        <div class="fetch-option active" id="fetchWebsiteOption" onclick="setFetchMode('website')">
+                            <span class="tick-circle">✓</span><i class="fa-solid fa-globe"></i><span>Website</span>
+                        </div>
+                        <div class="fetch-option" id="fetchImagesOption" onclick="setFetchMode('images')">
+                            <span class="tick-circle"></span><i class="fa-solid fa-image"></i><span>Images</span>
+                        </div>
+                        <div class="fetch-option" id="fetchColorsOption" onclick="setFetchMode('colors')">
+                            <span class="tick-circle"></span><i class="fa-solid fa-palette"></i><span>Colors</span>
+                        </div>
+                        <a href="https://cloneanyweb.site/create.html" class="fetch-option" style="text-decoration:none;color:inherit;">
+                            <span class="tick-circle"></span><i class="fa-solid fa-plus"></i><span>Create website</span>
+                        </a>
+                    </div>
+                    <div class="proxy-note" id="proxyNote">Works with any public website — Try: https://example.com</div>
+                    <div id="statusBar"><span class="spinner"></span><span id="statusMsg">Fetching...</span></div>
+                </div>
+                <div class="hero-stats">
+                    <div class="hero-stat"><span class="hero-stat-num">2000+</span><span class="hero-stat-label">Sites Replicated</span></div>
+                    <div class="hero-stat"><span class="hero-stat-num">1725+</span><span class="hero-stat-label">Happy Users</span></div>
+                    <div class="hero-stat"><span class="hero-stat-num">98%</span><span class="hero-stat-label">Fetch Success</span></div>
+                    <div class="hero-stat"><span class="hero-stat-num">$1.98</span><span class="hero-stat-label">Starts From</span></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="trendingSection">
+            <div class="section-head">
+                <div class="section-eyebrow"><i class="fa-solid fa-fire-flame-curved"></i> Trending This Week</div>
+                <h2 class="section-title">Trending <em>Replicas</em></h2>
+                <p class="section-sub">Most-Inspired websites this week — click any to Replica it instantly.</p>
+            </div>
+            <div class="cards-grid-wrap">
+                <div class="cards-grid" id="trendingGrid"></div>
+                <div class="carousel-dots" id="trendingDots" style="display:none;"></div>
+            </div>
+        </section>
+
+        <section class="video-section">
+            <div class="page-inner">
+                <div style="text-align:center;margin-bottom:8px;"><div class="section-label" style="justify-content:center;">How It Works</div></div>
+                <h2 style="text-align:center;font-family:var(--font-display);font-size:clamp(1.8rem,4vw,2.8rem);font-weight:900;letter-spacing:-2px;margin-bottom:8px;">Watch how easy it is to <em style="color:var(--accent);font-style:normal;">clone any website</em></h2>
+                <p style="text-align:center;color:var(--muted2);max-width:520px;margin:0 auto;font-size:.9rem;">See Cloners Ai in action — clone, edit, and download a full website in under 60 seconds.</p>
+                <div class="video-container">
+                    <div class="video-wrapper">
+                        <video class="video-player" id="demoVideo" poster="https://via.placeholder.com/1280x720/1a1a2e/00ffcc?text=CloneAnyWeb+Demo" muted playsinline loop>
+                            <source src="https://cloneanyweb.site/public/video.mp4" type="video/mp4">
+                        </video>
+                        <div class="video-overlay" onclick="document.getElementById('demoVideo').play()">
+                            <button class="video-play-btn"><i class="fa-solid fa-play"></i></button>
+                        </div>
+                    </div>
+                    <div class="video-caption"><i class="fa-regular fa-circle-play"></i> Watch the demo — clone, AI edit, live edit, download ZIP</div>
+                </div>
+            </div>
+        </section>
+
+        <section id="featuresSection">
+            <div class="page-inner">
+                <div class="features-header">
+                    <div class="section-label" style="justify-content:center;margin-bottom:14px;">Reviews</div>
+                    <h2>Loved by <em>builders</em>,<br>designers &amp; curious minds</h2>
+                    <p>Join thousands of developers, designers, and entrepreneurs who use Cloners Ai every week.</p>
+                </div>
+                <div class="testi-outer">
+                    <div class="testi-track" id="testiTrack">
+                        <div class="testi-slide active"><div class="testi-card"><div class="testi-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div><p class="testi-text">"Cloners Ai helped me rebuild my entire startup landing page in 20 minutes. The AI editor is magical — perfect for rapid prototyping!"</p><div class="testi-author"><div class="testi-avatar" style="background:rgba(255,99,71,.15);color:#ff6347;">RJ</div><div><div class="testi-name">Rajesh Kumar</div><div class="testi-role">Startup Founder, Bangalore, India</div></div></div></div></div>
+                        <div class="testi-slide"><div class="testi-card"><div class="testi-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div><p class="testi-text">"I've been a web developer for 15 years and this tool is revolutionary. Being able to inspect, clone, and modify any website's code visually is something I've always wanted."</p><div class="testi-author"><div class="testi-avatar" style="background:rgba(65,105,225,.15);color:#4169e1;">MW</div><div><div class="testi-name">Michael Williams</div><div class="testi-role">Senior Developer, San Francisco, USA</div></div></div></div></div>
+                        <div class="testi-slide"><div class="testi-card"><div class="testi-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div><p class="testi-text">"As a designer, I love studying how great websites are built. The ZIP download includes everything — images, fonts, CSS. Genius!"</p><div class="testi-author"><div class="testi-avatar" style="background:rgba(255,105,180,.15);color:#ff69b4;">SC</div><div><div class="testi-name">Sophie Chen</div><div class="testi-role">UX Designer, Toronto, Canada</div></div></div></div></div>
+                        <div class="testi-slide"><div class="testi-card"><div class="testi-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div><p class="testi-text">"I teach web development and Cloners Ai has become essential in my classroom. Students can see real-world code and rebuild sites themselves."</p><div class="testi-author"><div class="testi-avatar" style="background:rgba(138,43,226,.15);color:#8a2be2;">JH</div><div><div class="testi-name">James Harrington</div><div class="testi-role">Instructor, London, UK</div></div></div></div></div>
+                        <div class="testi-slide"><div class="testi-card"><div class="testi-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div><p class="testi-text">"The SEO analyzer saved me hours! My traffic increased 40% in a month after using the keyword insights."</p><div class="testi-author"><div class="testi-avatar" style="background:rgba(255,215,0,.15);color:#ffd700;">ET</div><div><div class="testi-name">Emma Thompson</div><div class="testi-role">Digital Marketer, Sydney, Australia</div></div></div></div></div>
+                        <div class="testi-slide"><div class="testi-card"><div class="testi-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div><p class="testi-text">"Incredible tool. I cloned a complex React website and it preserved all the structure. The AI editing feature is like having a junior developer."</p><div class="testi-author"><div class="testi-avatar" style="background:rgba(70,130,180,.15);color:#4682b4;">LS</div><div><div class="testi-name">Lukas Schmidt</div><div class="testi-role">Software Engineer, Berlin, Germany</div></div></div></div></div>
+                        <div class="testi-slide"><div class="testi-card"><div class="testi-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div><p class="testi-text">"I run an agency and we use Cloners Ai daily to create mockups for clients. We clone a site they like, customize it in minutes. They love it!"</p><div class="testi-author"><div class="testi-avatar" style="background:rgba(50,205,50,.15);color:#32cd32;">AO</div><div><div class="testi-name">Ana Oliveira</div><div class="testi-role">Agency Owner, São Paulo, Brazil</div></div></div></div></div>
+                        <div class="testi-slide"><div class="testi-card"><div class="testi-stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div><p class="testi-text">"This tool changed my career. I learned web development by cloning sites. Now I'm a freelancer building sites for clients. All thanks to Cloners Ai!"</p><div class="testi-author"><div class="testi-avatar" style="background:rgba(255,140,0,.15);color:#ff8c00;">CO</div><div><div class="testi-name">Chidi Okonkwo</div><div class="testi-role">Web Developer, Lagos, Nigeria</div></div></div></div></div>
+                    </div>
+                </div>
+                <div class="testi-controls">
+                    <button class="testi-nav-btn" id="testiPrev"><i class="fa-solid fa-arrow-left"></i></button>
+                    <div class="testi-dots" id="testiDots"></div>
+                    <button class="testi-nav-btn" id="testiNext"><i class="fa-solid fa-arrow-right"></i></button>
+                </div>
+            </div>
+        </section>
+
+        <section id="ctaSection">
+            <div class="page-inner">
+                <div class="cta-box">
+                    <h2>Ready to make your<br><em>first website?</em></h2>
+                    <p>It takes less than 30 seconds, to make any website</p>
+                    <div class="cta-btns">
+                        <a href="#" class="btn btn-accent btn-lg" onclick="document.getElementById('urlInput').focus();return false;"><i class="fa-solid fa-bolt"></i> Start Cloning Free</a>
+                        <a href="https://cloneanyweb.site/public/pricing.html" class="btn btn-ghost btn-lg">Pricing</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="recentSection">
+            <div class="section-head">
+                <div class="section-eyebrow"><i class="fa-solid fa-fire-flame-curved"></i> Live Activity</div>
+                <h2 class="section-title">What Builders Are <em>Making Today</em></h2>
+                <p class="section-sub">Today's top 4 most cloned sites — get inspired by what others are building.</p>
+            </div>
+            <div class="cards-grid-wrap">
+                <div class="cards-grid" id="recentList"></div>
+                <div id="emptyRecent" style="display:none;"><i class="fa-solid fa-fire" style="font-size:2rem;color:var(--muted);display:block;margin-bottom:12px;"></i>No activity yet today — be the first to clone something!</div>
+                <div class="carousel-dots" id="recentDots" style="display:none;"></div>
+            </div>
+        </section>
+
+        <footer>
+            <div class="footer-inner">
+                <div class="footer-top">
+                    <div class="footer-brand">
+                        <a href="https://cloneanyweb.site/" class="logo">CloneAnyWeb<span>.site</span></a>
+                        <p>The most powerful free website maker and AI editor. Replica, edit, and own any website in seconds.</p>
+                        <div class="footer-tags-row">
+                            <span class="footer-tag">#websitecloner</span><span class="footer-tag">#aieditor</span><span class="footer-tag">#webdev</span><span class="footer-tag">#free</span>
+                        </div>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Tool</h4>
+                        <a href="#" onclick="document.getElementById('urlInput').focus();return false;">Make a Website</a>
+                        <a href="#featuresSection">Features</a>
+                        <a href="https://cloneanyweb.site/create.html">Create</a>
+                        <a href="https://cloneanyweb.site/public/pricing.html">Pricing</a>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Legal</h4>
+                        <a href="https://cloneanyweb.site/public/privacy.html">Privacy Policy</a>
+                        <a href="https://cloneanyweb.site/public/terms.html">Terms of Service</a>
+                        <a href="https://cloneanyweb.site/public/refund.html">Refund Policy</a>
+                    </div>
+                    <div class="footer-col">
+                        <h4>Connect</h4>
+                        <a href="https://cloneanyweb.site/public/contact.html">Contact Us</a>
+                        <a href="#" style="color:var(--accent);">Nasir H.</a>
+                        <a href="#">Built with <i class="fa-solid fa-heart" style="color:var(--red);"></i> &amp; Coffee</a>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <div class="footer-copy">© 2026 CloneAnyWeb.site — Made with <i class="fa-solid fa-heart footer-heart"></i> by <a href="#">Nasir H.</a></div>
+                    <div class="footer-right">
+                        <a href="https://cloneanyweb.site/public/privacy.html">Privacy</a> · <a href="https://cloneanyweb.site/public/terms.html">Terms</a> · <a href="https://cloneanyweb.site/public/refund.html">Refund</a> · <a href="https://cloneanyweb.site/public/contact.html">Contact</a> · <a href="https://cloneanyweb.site/public/pricing.html">Pricing</a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <!-- WORKSPACE -->
+    <div id="wsOverlay">
+        <div class="ws-topbar">
+            <button class="ws-back" id="btnBack"><i class="fa-solid fa-arrow-left"></i> Back</button>
+            <img id="wsFavicon" class="ws-favicon" src="" alt="" onerror="this.style.display='none'"/>
+            <span id="wsTitle" class="ws-title">&mdash;</span>
+            <span id="wsUrl" class="ws-url">&mdash;</span>
+            <div class="ws-actions">
+                <button class="btn btn-green" id="btnDownloadZip" style="padding:6px 12px;font-size:.74rem;"><i class="fa-solid fa-download"></i> Save ZIP</button>
+                <button class="btn btn-deploy" id="btnDeploy" style="padding:6px 12px;font-size:.74rem;"><i class="fa-solid fa-rocket"></i> Deploy</button>
+            </div>
+        </div>
+        <div id="wsStatus"><span id="wsStatusMsg"></span></div>
+        <div class="limit-banner" id="limitBanner"><i class="fa-solid fa-triangle-exclamation"></i><span id="limitBannerMsg"></span></div>
+        <div class="ws-tabs">
+            <button class="ws-tab active" data-ws-tab="preview"><i class="fa-regular fa-eye"></i> Preview</button>
+            <button class="ws-tab" data-ws-tab="code"><i class="fa-solid fa-code"></i> Code</button>
+            <button class="ws-tab" data-ws-tab="live" id="liveTabBtn"><i class="fa-solid fa-pen-to-square"></i> Live Edit</button>
+            <button class="ws-tab" data-ws-tab="ai" id="aiTabBtn" style="color:var(--ai);"><i class="fa-solid fa-wand-magic-sparkles"></i> AI Editor</button>
+        </div>
+        <div class="ws-panel active" id="previewPanel">
+            <div class="preview-bar"><span class="dot dot-r"></span><span class="dot dot-y"></span><span class="dot dot-g"></span><span style="flex:1;text-align:center;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:.66rem;" id="previewUrlBar">&mdash;</span></div>
+            <iframe id="previewFrame" sandbox="allow-scripts allow-same-origin allow-forms allow-popups allow-modals allow-downloads" allow="fullscreen" title="Preview"></iframe>
+        </div>
+        <div class="ws-panel" id="codePanel">
+            <div class="code-bar">
+                <span style="font-family:var(--font-mono);font-size:.6rem;color:var(--muted);flex:1;padding:0 12px;" id="codeLineCount"></span>
+                <button class="btn btn-ghost" id="btnCopy" style="padding:5px 11px;font-size:.7rem;"><i class="fa-solid fa-copy"></i> Copy</button>
+                <button class="btn btn-ghost" id="btnSaveCode" style="padding:5px 11px;font-size:.7rem;"><i class="fa-solid fa-floppy-disk"></i> Save</button>
+                <button class="btn btn-ghost" id="btnDownloadHTML" style="padding:5px 11px;font-size:.7rem;"><i class="fa-solid fa-download"></i> Download</button>
+            </div>
+            <div id="aceEditor"></div>
+        </div>
+        <div class="ws-panel" id="livePanel" style="position:relative;">
+            <div class="gate-overlay" id="liveGate" style="display:none;">
+                <div class="gate-icon"><i class="fa-solid fa-lock"></i></div>
+                <div class="gate-title" id="liveGateTitle">Sign in to use Live Edit</div>
+                <div class="gate-desc" id="liveGateDesc">Live click-to-edit requires a free account. Get 5 free edits/month.</div>
+                <button class="gate-btn" id="liveGateBtn" onclick="window.openLoginModal('live_edit')"><i class="fa-brands fa-google"></i> Sign in Free</button>
+            </div>
+            <div class="edit-bar">
+                <span class="edit-hint"><strong>Click</strong> &amp; edit | <strong>Right-click</strong> for styles</span>
+                <span id="liveEditCount" style="font-family:var(--font-mono);font-size:.62rem;color:var(--muted2);"></span>
+                <button class="btn btn-ghost" id="btnSave" style="padding:5px 11px;font-size:.7rem;"><i class="fa-solid fa-floppy-disk"></i> Save Edits</button>
+            </div>
+            <iframe id="editFrame" sandbox="allow-scripts allow-same-origin allow-forms allow-popups allow-modals" title="Live Editor"></iframe>
+        </div>
+        <div class="ws-panel" id="aiPanel" style="position:relative;">
+            <div class="gate-overlay" id="aiGate" style="display:none;">
+                <div class="gate-icon"><i class="fa-solid fa-wand-magic-sparkles" style="color:var(--ai);"></i></div>
+                <div class="gate-title" id="aiGateTitle">Sign in to use AI Editor</div>
+                <div class="gate-desc" id="aiGateDesc">AI editing requires a free account. Get 3 free AI edits/month.</div>
+                <button class="gate-btn" style="background:var(--ai);" id="aiGateBtn" onclick="window.openLoginModal('ai_edit')"><i class="fa-brands fa-google"></i> Sign in Free</button>
+            </div>
+            <div class="ai-layout">
+                <div class="ai-chat-col" id="aiChatCol">
+                    <div class="ai-chat-header">
+                        <i class="fa-solid fa-wand-magic-sparkles" style="color:var(--ai);"></i>
+                        <h3>AI Website Editor</h3>
+                        <span id="aiEditCount" style="font-family:var(--font-mono);font-size:.62rem;color:var(--muted2);margin-left:6px;"></span>
+                        <button class="btn btn-ghost" id="btnAiUndo" style="margin-left:auto;padding:4px 11px;font-size:.68rem;"><i class="fa-solid fa-rotate-left"></i> Undo</button>
+                    </div>
+                    <div class="ai-messages" id="aiMessages">
+                        <div class="ai-msg ai">
+                            <div class="ai-msg-avatar">AI</div>
+                            <div class="ai-msg-bubble">
+                                <div class="ai-msg-name">Cloners Ai Editor</div>
+                                <div class="ai-msg-text">👋 Hey! Describe what you want changed on this website!</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="ai-quick" id="aiQuickPrompts">
+                        <button class="ai-quick-btn">Add a pricing section with 3 tiers</button>
+                        <button class="ai-quick-btn">Add a contact form with validation</button>
+                        <button class="ai-quick-btn">Add a cookie consent banner</button>
+                        <button class="ai-quick-btn">Add a back-to-top floating button</button>
+                        <button class="ai-quick-btn">Add a FAQ accordion section</button>
+                    </div>
+                    <div class="ai-input-row">
+                        <div class="ai-textarea-wrap">
+                            <textarea id="aiPrompt" placeholder="Tell AI what to change..." rows="2"></textarea>
+                            <button id="aiSendBtn"><i class="fa-solid fa-paper-plane"></i> Send</button>
+                        </div>
+                        <div class="ai-input-hint">Press <strong>Enter</strong> to send &middot; <strong>Shift+Enter</strong> new line</div>
+                    </div>
+                </div>
+                <div class="ai-chat-toggle" onclick="toggleAIChat()"><i class="fa-solid fa-chevron-right"></i></div>
+                <div class="ai-preview-col" id="aiPreviewCol">
+                    <div class="ai-preview-header">
+                        <h4><i class="fa-regular fa-eye"></i> AI Preview</h4>
+                        <div class="ai-preview-actions">
+                            <div class="ai-device-switcher">
+                                <button class="ai-device-btn active" data-device="desktop" onclick="setAIDevice('desktop')"><i class="fa-solid fa-desktop"></i></button>
+                                <button class="ai-device-btn" data-device="tablet" onclick="setAIDevice('tablet')"><i class="fa-solid fa-tablet-alt"></i></button>
+                                <button class="ai-device-btn" data-device="mobile" onclick="setAIDevice('mobile')"><i class="fa-solid fa-mobile-alt"></i></button>
+                            </div>
+                            <button class="btn btn-ghost" id="btnApplyAi" style="padding:5px 11px;font-size:.7rem;"><i class="fa-solid fa-floppy-disk"></i> Save Edits</button>
+                        </div>
+                    </div>
+                    <iframe id="aiPreviewFrame" sandbox="allow-scripts allow-same-origin" title="AI Preview" class="desktop"></iframe>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- EDIT MODAL -->
+    <div id="editModal">
+        <div class="modal-box">
+            <div class="modal-header">
+                <div style="display:flex;align-items:center;"><h3 id="modalTitle">Edit</h3><span class="modal-type" id="modalType">TEXT</span></div>
+                <button class="modal-close" id="btnCloseModal">×</button>
+            </div>
+            <div class="modal-body" id="modalBody"></div>
+            <div class="modal-footer">
+                <button class="btn btn-ghost" id="btnModalCancel">Cancel</button>
+                <button class="btn btn-accent" id="btnModalApply"><i class="fa-solid fa-check"></i> Apply</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- IMAGE MODAL -->
+    <div id="imageModal">
+        <div class="image-modal-box">
+            <div class="image-modal-header">
+                <h3><i class="fa-solid fa-images"></i> Image Gallery <span class="image-count-badge" id="imageCount">0 images</span></h3>
+                <button class="image-modal-close" onclick="closeImageModal()"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <div class="image-modal-body" id="imageModalBody"><div class="image-grid" id="imageGrid"></div></div>
+            <div class="image-modal-footer">
+                <div class="image-stats">
+                    <div class="image-stat"><i class="fa-regular fa-image"></i> <span id="imageTotalCount">0</span> total</div>
+                    <div class="image-stat"><i class="fa-regular fa-hard-drive"></i> <span id="imageSizeEstimate">~0 MB</span></div>
+                </div>
+                <button class="image-download-all-large" onclick="downloadAllImages()"><i class="fa-solid fa-download"></i> Download All as ZIP</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- COLOR MODAL -->
+    <div id="colorModal">
+        <div class="color-modal-box">
+            <div class="color-modal-header">
+                <h3><i class="fa-solid fa-palette"></i> Color Palette</h3>
+                <button class="color-modal-close" onclick="closeColorModal()"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <div class="color-modal-body" id="colorModalBody"></div>
+            <div class="color-modal-footer">
+                <button class="color-export-btn" onclick="exportColorsAsCSS()"><i class="fa-solid fa-code"></i> Export as CSS</button>
+                <button class="color-export-btn" onclick="copyAllColors()"><i class="fa-regular fa-copy"></i> Copy All</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ZIP PROGRESS -->
+    <div id="zipProgress"><span class="spinner"></span><span id="zipMsg">Building ZIP...</span><div class="zip-bar-wrap"><div class="zip-bar" id="zipBar" style="width:0%"></div></div></div>
+
+    <!-- DEPLOY MODAL -->
+    <div id="deployModal">
+        <div style="background:linear-gradient(145deg,rgba(20,20,36,.99),rgba(10,10,22,.99));border:1px solid rgba(0,255,204,.2);border-radius:22px;width:min(480px,94vw);overflow:hidden;box-shadow:0 40px 80px rgba(0,0,0,.7);animation:popIn .25s cubic-bezier(.34,1.56,.64,1);">
+            <div style="padding:20px 24px;border-bottom:1px solid rgba(255,255,255,.07);display:flex;align-items:center;justify-content:space-between;">
+                <h3 style="font-family:var(--font-display);font-size:1.1rem;font-weight:800;color:white;display:flex;align-items:center;gap:10px;"><i class="fa-solid fa-rocket" style="color:var(--accent2);"></i> Deploy Site</h3>
+                <button onclick="closeDeployModal()" style="background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:50%;width:34px;height:34px;display:flex;align-items:center;justify-content:center;color:var(--muted2);cursor:pointer;font-size:.9rem;">✕</button>
+            </div>
+            <div style="padding:24px;" id="deployModalBody"></div>
+        </div>
+    </div>
+
+    <!-- LOGIN MODAL -->
+    <div id="loginModal">
+        <div class="login-box">
+            <div class="login-header">
+                <button class="login-close" onclick="closeLoginModal()"><i class="fa-solid fa-xmark"></i></button>
+                <span class="login-logo">Clone<span>AnyWeb</span></span>
+                <div class="login-title" id="loginTitle">Sign in to continue</div>
+                <div class="login-subtitle" id="loginSubtitle">Join 1000+ builders who clone &amp; edit websites with AI.</div>
+            </div>
+            <div class="login-reason" id="loginReason"><i class="fa-solid fa-lock"></i><span id="loginReasonText"></span></div>
+            <div class="login-body">
+                <a href="https://cloneanyweb.site/auth.php?action=login" class="login-google-btn">
+                    <svg viewBox="0 0 18 18" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M17.64 9.2c0-.637-.057-1.251-.164-1.84H9v3.481h4.844c-.209 1.125-.843 2.078-1.796 2.716v2.259h2.908c1.702-1.567 2.684-3.875 2.684-6.615z" fill="#4285F4"/>
+                        <path d="M9 18c2.43 0 4.467-.806 5.956-2.184l-2.908-2.259c-.806.54-1.837.86-3.048.86-2.344 0-4.328-1.584-5.036-3.711H.957v2.332C2.438 15.983 5.482 18 9 18z" fill="#34A853"/>
+                        <path d="M3.964 10.706A5.41 5.41 0 0 1 3.682 9c0-.593.102-1.17.282-1.706V4.962H.957A8.996 8.996 0 0 0 0 9c0 1.452.348 2.827.957 4.038l3.007-2.332z" fill="#FBBC05"/>
+                        <path d="M9 3.58c1.321 0 2.508.454 3.44 1.345l2.582-2.58C13.463.891 11.426 0 9 0 5.482 0 2.438 2.017.957 4.962L3.964 6.294C4.672 4.169 6.656 3.58 9 3.58z" fill="#EA4335"/>
+                    </svg>
+                    Continue with Google
+                </a>
+                <div class="login-divider">Free · No credit card needed</div>
+                <div class="login-perks">
+                    <div class="login-perk"><i class="fa-solid fa-check"></i> Unlimited after sign in</div>
+                    <div class="login-perk"><i class="fa-solid fa-pen-to-square"></i> 5 free live edits/month</div>
+                    <div class="login-perk"><i class="fa-solid fa-wand-magic-sparkles"></i> 3 free AI edits/month</div>
+                    <div class="login-perk"><i class="fa-solid fa-chart-line"></i> SEO analysis included</div>
+                    <div class="login-perk"><i class="fa-solid fa-shield-halved"></i> Your history saved securely</div>
+                </div>
+            </div>
+            <div class="login-footer">By signing in you agree to our <a href="https://cloneanyweb.site/public/terms.html">Terms</a> &amp; <a href="https://cloneanyweb.site/public/privacy.html">Privacy Policy</a>.</div>
+        </div>
+    </div>
+
+    <!-- USER PROFILE SIDE PANEL -->
+    <div id="userPanelOverlay" onclick="closeUserPanel()"></div>
+    <div id="userPanel">
+        <div class="up-header">
+            <div class="up-header-inner">
+                <div class="up-avatar-wrap"><img id="upAvatar" src="" alt="" class="up-avatar"/><div class="up-avatar-ring"></div></div>
+                <div class="up-info">
+                    <div class="up-name" id="upName">—</div>
+                    <div class="up-email" id="upEmail">—</div>
+                    <div class="up-badge"><i class="fa-brands fa-google"></i> Google Account</div>
+                </div>
+            </div>
+            <button class="up-close" onclick="closeUserPanel()"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <div class="up-body">
+            <div class="up-section-label">Your Activity</div>
+            <div class="up-stats">
+                <div class="up-stat"><span class="up-stat-num" id="upCloneCount">0</span><span class="up-stat-label">Sites created</span></div>
+                <div class="up-stat"><span class="up-stat-num" id="upSessionCount">1</span><span class="up-stat-label">Sessions</span></div>
+            </div>
+            <div class="up-section-label">Monthly Usage</div>
+            <div class="up-quota-section">
+                <div class="up-quota-row">
+                    <div class="up-quota-info"><span class="up-quota-name">Fetches</span><span class="up-quota-nums" id="upFetchNums" style="color:var(--accent);"></span></div>
+                    <div class="up-quota-bar-wrap"><div class="up-quota-bar" id="upFetchBar" style="background:var(--accent);"></div></div>
+                </div>
+                <div class="up-quota-row" style="margin-top:10px;">
+                    <div class="up-quota-info"><span class="up-quota-name">Live Edits</span><span class="up-quota-nums" id="upEditNums" style="color:#a78bfa;"></span></div>
+                    <div class="up-quota-bar-wrap"><div class="up-quota-bar" id="upEditBar" style="background:#7c3aed;"></div></div>
+                </div>
+                <div class="up-quota-row" style="margin-top:10px;">
+                    <div class="up-quota-info"><span class="up-quota-name">AI Edits</span><span class="up-quota-nums" id="upAINums" style="color:var(--ai);"></span></div>
+                    <div class="up-quota-bar-wrap"><div class="up-quota-bar" id="upAIBar" style="background:var(--ai);"></div></div>
+                </div>
+            </div>
+            <div class="up-section-label">Quick Actions</div>
+            <div class="up-actions">
+                <button class="up-action-btn" onclick="closeUserPanel();document.getElementById('urlInput').focus();"><i class="fa-solid fa-bolt"></i><span>Clone a Website</span><i class="fa-solid fa-arrow-right up-action-arrow"></i></button>
+                <a href="https://cloneanyweb.site/public/pricing.html" class="up-action-btn"><i class="fa-solid fa-tag"></i><span>Upgrade Plan</span><i class="fa-solid fa-arrow-right up-action-arrow"></i></a>
+                <a href="https://cloneanyweb.site/public/contact.html" class="up-action-btn"><i class="fa-solid fa-envelope"></i><span>Contact Support</span><i class="fa-solid fa-arrow-right up-action-arrow"></i></a>
+            </div>
+            <div class="up-section-label">Account</div>
+            <div class="up-actions">
+                <button class="up-action-btn up-logout" onclick="doLogout()"><i class="fa-solid fa-right-from-bracket"></i><span>Sign Out</span><i class="fa-solid fa-arrow-right up-action-arrow"></i></button>
+            </div>
+        </div>
+        <div class="up-footer"><a href="https://cloneanyweb.site/public/privacy.html">Privacy</a><span>·</span><a href="https://cloneanyweb.site/public/terms.html">Terms</a><span>·</span><span>CloneAnyWeb.site</span></div>
+    </div>
+
+    <script>
+    (function () {
+        'use strict';
+
+        var aceEditor = null;
+        var LIMITS = { guest:{fetch:2,liveEdit:0,aiEdit:0}, user:{fetch:5,liveEdit:5,aiEdit:1}, pro:{fetch:105,liveEdit:50,aiEdit:30,deploy:2}, proplus:{fetch:105,liveEdit:50,aiEdit:30,deploy:10} };
+        var currentFetchMode = 'website';
+        var extractedImages=[], extractedColors=[];
+        var rawHTML='', currentURL='', currentTitle='';
+        var editTarget=null, editType='', editModeOn=true;
+        var pendingHTMLCb=null, recentSites=[];
+        var localImages={}, assetMap={};
+        var aiPreviousHTML='', aiWorkingHTML='';
+        var _authUser=null, _loginReason='';
+        var currentDevice='desktop';
+        var aiChatCollapsed=false;
+        var videoElement=document.getElementById('demoVideo');
+        var videoSection=document.querySelector('.video-section');
+
+        // ── TOAST ──
+        function showToast(message, icon) {
+            icon = icon||'check-circle';
+            var toast=document.getElementById('toastNotification');
+            var msgSpan=document.getElementById('toastMessage');
+            var iconEl=toast.querySelector('i');
+            iconEl.className='fa-solid fa-'+icon;
+            msgSpan.textContent=message;
+            toast.classList.add('show');
+            setTimeout(function(){toast.classList.remove('show');},2500);
+        }
+
+        var thumbnailImages=['/img/img11.png','/img/img2.png','/img/img3.png','/img/img4.png','/img/img5.png','/img/img6.png','/img/img7.png','/img/img8.png'];
+
+        // ── INJECTOR ──
+        function buildInjectorCode() {
+            var c=[];
+            c.push('(function(){var em=true,n=0;');
+            c.push('function assignIDs(){document.querySelectorAll("*").forEach(function(el){if(!el.dataset.wci)el.dataset.wci="w"+(n++);});}');
+            c.push('function isEditable(el){var t=el.tagName.toLowerCase();if(t==="img"||t==="a"||t==="button")return true;if(t==="input"&&(el.type==="button"||el.type==="submit"))return true;if(t==="span"||t==="p"||t==="h1"||t==="h2"||t==="h3"||t==="h4"||t==="h5"||t==="h6"||t==="div"||t==="li"){if(el.children.length===0)return true;var h=true;for(var i=0;i<el.childNodes.length;i++){if(el.childNodes[i].nodeType===1){h=false;break;}}return h;}return false;}');
+            c.push('function getCS(el){var s=window.getComputedStyle(el);return{color:s.color,backgroundColor:s.backgroundColor,fontSize:s.fontSize,fontWeight:s.fontWeight,padding:s.padding,margin:s.margin,borderRadius:s.borderRadius};}');
+            c.push('function bindAll(){document.querySelectorAll("*").forEach(function(el){if(el.dataset.wcBound)return;el.dataset.wcBound="1";');
+            c.push('el.addEventListener("mouseover",function(e){if(!em||!isEditable(el))return;e.stopPropagation();document.querySelectorAll(".wch").forEach(function(x){x.classList.remove("wch");});el.classList.add("wch");});');
+            c.push('el.addEventListener("mouseout",function(){if(!isEditable(el))return;el.classList.remove("wch");});');
+            c.push('el.addEventListener("click",function(e){if(!em||!isEditable(el))return;e.preventDefault();e.stopPropagation();var t=el.tagName.toLowerCase(),d={tag:t,id:el.dataset.wci,type:null};if(t==="img"){d.type="image";d.src=el.src;d.alt=el.alt||"";}else if(t==="button"||(t==="input"&&(el.type==="button"||el.type==="submit"))){d.type="button";d.text=el.value||el.innerText||"";d.href=el.dataset.href||"";}else if(t==="a"){d.type="link";d.text=el.innerText.trim()||"";d.href=el.getAttribute("data-wc-href")||el.getAttribute("href")||"";d.id=el.dataset.wci;}else if(isEditable(el)){var tx=(el.innerText||"").trim();if(!tx||tx.length>500)return;d.type="text";d.text=tx;}if(!d.type)return;window.parent.postMessage({wc_click:d},"*");});');
+            c.push('el.addEventListener("contextmenu",function(e){e.preventDefault();e.stopPropagation();window.parent.postMessage({wc_context:{id:el.dataset.wci,tag:el.tagName,styles:getCS(el)}},"*");return false;});');
+            c.push('if(el.tagName==="A"){el.addEventListener("click",function(e){if(em)e.preventDefault();});}');
+            c.push('if(el.tagName==="FORM"){el.addEventListener("submit",function(e){e.preventDefault();});}');
+            c.push('});}');
+            c.push('function init(){assignIDs();bindAll();}');
+            c.push('if(document.readyState==="loading"){document.addEventListener("DOMContentLoaded",init);}else{init();}');
+            c.push('window.addEventListener("message",function(e){var d=e.data;if(!d)return;');
+            c.push('if(typeof d.wc_toggle!=="undefined"){em=d.wc_toggle;}');
+            c.push('if(d.wc_apply){var a=d.wc_apply,el=null;document.querySelectorAll("*").forEach(function(x){if(x.dataset.wci===a.id)el=x;});if(!el)return;');
+            c.push('if(a.type==="text"){if(el.childNodes.length>0){for(var i=0;i<el.childNodes.length;i++){if(el.childNodes[i].nodeType===3){el.childNodes[i].nodeValue=a.value;break;}}}else{el.innerText=a.value;}}');
+            c.push('if(a.type==="image"){el.src=a.src;if(typeof a.alt!=="undefined")el.alt=a.alt;}');
+            c.push('if(a.type==="link"){if(el.tagName==="A"){if(a.text){if(el.childNodes.length>0){for(var i=0;i<el.childNodes.length;i++){if(el.childNodes[i].nodeType===3){el.childNodes[i].nodeValue=a.text;break;}}}else{el.innerText=a.text;}}el.setAttribute("href","javascript:void(0)");el.dataset.wcHref=a.href;}}');
+            c.push('if(a.type==="button"){if(a.text){if(el.tagName==="INPUT")el.value=a.text;else el.innerText=a.text;}if(a.href)el.dataset.href=a.href;}}');
+            c.push('if(d.wc_style){var a=d.wc_style,el=null;document.querySelectorAll("*").forEach(function(x){if(x.dataset.wci===a.id)el=x;});if(el){for(var p in a.styles){if(a.styles.hasOwnProperty(p))el.style[p]=a.styles[p];}}}');
+            c.push('if(d.wc_gethtml)window.parent.postMessage({wc_html:document.documentElement.outerHTML},"*");');
+            c.push('});})();');
+            return c.join('\n');
+        }
+
+        function loadEditFrame(html) {
+            var frame=document.getElementById('editFrame');
+            var sc='scr'+'ipt';
+            var inj='<style>.wch{outline:2px dashed #00ffcc!important;outline-offset:2px!important;cursor:pointer!important;box-shadow:0 0 0 3px rgba(0,255,204,.1)!important;}</style>';
+            inj+='<'+sc+'>'+buildInjectorCode()+'</'+sc+'>';
+            var patched;
+            if(html.indexOf('<\/body>')!==-1)patched=html.replace('<\/body>',inj+'<\/body>');
+            else if(html.indexOf('<\/html>')!==-1)patched=html.replace('<\/html>',inj+'<\/html>');
+            else patched=html+inj;
+            try{var blob=new Blob([patched],{type:'text/html'});frame.src=URL.createObjectURL(https://cloneanyweb.site/blob);}
+            catch(e){frame.srcdoc=patched;}
+        }
+
+        // ── USAGE ──
+        function getMonthKey(){var d=new Date();return d.getFullYear()+'-'+(d.getMonth()+1);}
+        function getUsage(type){
+            var t=(type==='images'||type==='colors')?'fetch':type;
+            if(!_authUser){try{return parseInt(localStorage.getItem('caw_usage_'+t+'_'+getMonthKey())||'0');}catch(e){return 0;}}
+            return (_authUser.usage&&_authUser.usage[t]!==undefined)?_authUser.usage[t]:0;
+        }
+        function incUsage(type){
+            var t=(type==='images'||type==='colors')?'fetch':type;
+            if(!_authUser){try{var k='caw_usage_'+t+'_'+getMonthKey();var v=parseInt(localStorage.getItem(k)||'0')+1;localStorage.setItem(k,v);refreshQuotaUI();return v;}catch(e){return 1;}}
+            var xhr=new XMLHttpRequest();xhr.open('POST','/usage.php?action=increment',true);xhr.setRequestHeader('Content-Type','application/json');
+            xhr.onload=function(){if(xhr.status===200){try{var data=JSON.parse(xhr.responseText);if(data.success){if(!_authUser.usage)_authUser.usage={};if(data.fetch!==undefined)_authUser.usage.fetch=data.fetch;if(data.liveEdit!==undefined)_authUser.usage.liveEdit=data.liveEdit;if(data.aiEdit!==undefined)_authUser.usage.aiEdit=data.aiEdit;refreshQuotaUI();}}catch(e){}}};
+            xhr.send(JSON.stringify({type:t,month:getMonthKey()}));
+            if(!_authUser.usage)_authUser.usage={fetch:0,liveEdit:0,aiEdit:0};
+            _authUser.usage[t]=(_authUser.usage[t]||0)+1;
+            refreshQuotaUI();
+            return _authUser.usage[t];
+        }
+        function getLimit(type){
+            var t=(type==='images'||type==='colors')?'fetch':type;
+            if(_authUser&&_authUser.plan==='pro')return LIMITS.pro[t]||0;
+            return LIMITS[_authUser?'user':'guest'][t]||0;
+        }
+        function canDo(type){return getUsage(type)<getLimit(type);}
+
+        window.setFetchMode=function(mode){
+            currentFetchMode=mode;
+            document.querySelectorAll('.fetch-option').forEach(function(o){o.classList.remove('active');});
+            document.getElementById('fetch'+mode.charAt(0).toUpperCase()+mode.slice(1)+'Option').classList.add('active');
+            document.querySelectorAll('.fetch-option .tick-circle').forEach(function(t){t.textContent='';});
+            document.querySelectorAll('.fetch-option.active .tick-circle').forEach(function(t){t.textContent='✓';});
+            updateProxyNote();
+        };
+
+        function updateUsageLabels(){
+            var fu=getUsage('fetch'),fl=getLimit('fetch');
+            var fc=document.getElementById('udropFetchCount'),fb=document.getElementById('udropFetchBar');
+            if(fc)fc.textContent=fu+'/'+fl;
+            if(fb)fb.style.width=(fl>0?Math.min(100,(fu/fl*100)):0)+'%';
+            var upfn=document.getElementById('upFetchNums'),upfb=document.getElementById('upFetchBar');
+            if(upfn)upfn.textContent=fu+' / '+fl;
+            if(upfb)upfb.style.width=(fl>0?Math.min(100,(fu/fl*100)):0)+'%';
+        }
+
+        // ── EXTRACTORS ──
+        function extractImagesFromHTML(html,base){
+            var images=[];
+            var m;
+            var ir=/<img[^>]+src=["']([^"']+)["'][^>]*>/gi;
+            while((m=ir.exec(html))!==null){try{var u=new URL(https://cloneanyweb.site/m[1],base).href;if(!images.includes(u))images.push(u);}catch(e){}}
+            var br=/background(?:-image)?\s*:\s*url\(["']?([^"')]+)["']?\)/gi;
+            while((m=br.exec(html))!==null){try{var u=new URL(https://cloneanyweb.site/m[1],base).href;if(!images.includes(u))images.push(u);}catch(e){}}
+            return [...new Set(images)];
+        }
+        function extractColorsFromHTML(html){
+            var cm={};
+            (html.match(/#([0-9A-Fa-f]{3}){1,2}\b/g)||[]).forEach(function(h){cm[h.toUpperCase()]=true;});
+            (html.match(/rgb\(\s*\d+\s*,\s*\d+\s*,\s*\d+\s*\)/g)||[]).forEach(function(c){cm[c]=true;});
+            (html.match(/rgba\(\s*\d+\s*,\s*\d+\s*,\s*\d+\s*,\s*[0-9.]+\s*\)/g)||[]).forEach(function(c){cm[c]=true;});
+            return Object.keys(cm);
+        }
+        function groupColorsByFamily(colors){
+            var fam={red:[],orange:[],yellow:[],green:[],blue:[],purple:[],pink:[],gray:[],black:[],white:[]};
+            function pc(c){if(c.startsWith('#')){var h=c.slice(1);if(h.length===3)h=h.split('').map(function(x){return x+x;}).join('');return{r:parseInt(h.slice(0,2),16),g:parseInt(h.slice(2,4),16),b:parseInt(h.slice(4,6),16)};}var r=c.match(/\d+/g);return r&&r.length>=3?{r:parseInt(r[0]),g:parseInt(r[1]),b:parseInt(r[2])}:{r:128,g:128,b:128};}
+            var unique=[],thr=30;
+            colors.forEach(function(c){var r1=pc(c);var sim=false;for(var i=0;i<unique.length;i++){var r2=pc(unique[i]);if(Math.sqrt(Math.pow(r1.r-r2.r,2)+Math.pow(r1.g-r2.g,2)+Math.pow(r1.b-r2.b,2))<thr){sim=true;break;}}if(!sim)unique.push(c);});
+            unique.forEach(function(c){var r=pc(c);if(r.r>200&&r.g>200&&r.b>200)fam.white.push(c);else if(r.r<50&&r.g<50&&r.b<50)fam.black.push(c);else if(Math.abs(r.r-r.g)<30&&Math.abs(r.g-r.b)<30)fam.gray.push(c);else if(r.r>200&&r.g<100&&r.b<100)fam.red.push(c);else if(r.r>200&&r.g>100&&r.g<200&&r.b<100)fam.orange.push(c);else if(r.r>200&&r.g>200&&r.b<100)fam.yellow.push(c);else if(r.r<100&&r.g>150&&r.b<100)fam.green.push(c);else if(r.r<100&&r.b>200)fam.blue.push(c);else if(r.r>150&&r.g<100&&r.b>150)fam.purple.push(c);else if(r.r>200&&r.g<150&&r.b>150)fam.pink.push(c);else fam.gray.push(c);});
+            var res={};Object.keys(fam).forEach(function(k){if(fam[k].length>0)res[k]=fam[k];});
+            return{families:res,primary:unique};
+        }
+
+        // ── IMAGE MODAL ──
+        window.showImageModal=function(){
+            var modal=document.getElementById('imageModal'),grid=document.getElementById('imageGrid');
+            grid.innerHTML='';
+            if(!extractedImages.length){grid.innerHTML='<div style="text-align:center;padding:60px;color:var(--muted2);"><i class="fa-solid fa-image" style="font-size:4rem;opacity:0.4;margin-bottom:16px;display:block;"></i><p>No images found</p></div>';}
+            else{extractedImages.forEach(function(imgUrl,idx){var item=document.createElement('div');item.className='image-item';var fn=imgUrl.split('/').pop().split('?')[0]||'image-'+(idx+1);item.innerHTML='<div class="image-preview"><img src="'+escapeHTML(imgUrl)+'" onerror="this.parentElement.innerHTML=\'<i class=\\\'fa-solid fa-image-slash\\\' style=\\\'font-size:2rem;color:var(--muted);\\\'></i>\'"></div><div class="image-info"><div class="image-name">'+escapeHTML(fn)+'</div><div class="image-actions"><button class="image-btn" onclick="downloadSingleImage(\''+escapeHTML(imgUrl)+'\',\''+escapeHTML(fn)+'\')"><i class="fa-solid fa-download"></i> Download</button><button class="image-btn" onclick="copyImageUrl(\''+escapeHTML(imgUrl)+'\')"><i class="fa-regular fa-copy"></i> Copy</button></div></div>';grid.appendChild(item);});
+            document.getElementById('imageCount').textContent=extractedImages.length+' images';
+            document.getElementById('imageTotalCount').textContent=extractedImages.length;
+            document.getElementById('imageSizeEstimate').textContent='~'+Math.round(extractedImages.length*0.15*10)/10+' MB';}
+            modal.classList.add('open');
+        };
+        window.closeImageModal=function(){document.getElementById('imageModal').classList.remove('open');};
+        window.downloadSingleImage=function(url,filename){incUsage('fetch');showToast('Downloading...','download');var xhr=new XMLHttpRequest();xhr.open('GET','/proxy.php?url='+encodeURIComponent(url)+'&type=blob',true);xhr.responseType='blob';xhr.timeout=30000;xhr.onload=function(){if(xhr.status===200){triggerDL(xhr.response,filename,xhr.getResponseHeader('content-type')||'image/jpeg');showToast('Downloaded!','check-circle');}else{showToast('Download failed','exclamation-circle');}};xhr.onerror=function(){showToast('Network error','exclamation-circle');};xhr.send();};
+        window.copyImageUrl=function(url){navigator.clipboard.writeText(url).then(function(){showToast('URL copied!','copy');});};
+        window.downloadAllImages=function(){if(!window.JSZip||!extractedImages.length){showToast('No images','exclamation-circle');return;}incUsage('fetch');showZipProgress('Preparing...',0);var zip=new JSZip(),folder=zip.folder('images'),total=extractedImages.length,done=0,errors=0;extractedImages.forEach(function(url,idx){var xhr=new XMLHttpRequest();xhr.open('GET','/proxy.php?url='+encodeURIComponent(url)+'&type=blob',true);xhr.responseType='blob';xhr.timeout=30000;function finish(){done++;showZipProgress('Downloading '+done+'/'+total,Math.round(done/total*80));if(done===total){zip.generateAsync({type:'blob'}).then(function(c){hideZipProgress();triggerDL(c,'website-images.zip','application/zip');showToast('Downloaded '+(total-errors)+' images','check-circle');});}}xhr.onload=function(){if(xhr.status===200){var fn=url.split('/').pop().split('?')[0]||'image-'+(idx+1)+'.jpg';folder.file(fn,xhr.response);}else{errors++;}finish();};xhr.onerror=function(){errors++;finish();};xhr.send();});};
+
+        // ── COLOR MODAL ──
+        window.showColorModal=function(){
+            var modal=document.getElementById('colorModal'),body=document.getElementById('colorModalBody');
+            if(!extractedColors.length){body.innerHTML='<div style="text-align:center;padding:40px;color:var(--muted2);">No colors found.</div>';}
+            else{var grouped=groupColorsByFamily(extractedColors);var html='<div class="color-palette"><div class="color-palette-title">🎨 Primary Palette</div><div class="color-palette-grid">';grouped.primary.slice(0,8).forEach(function(color){html+='<div class="color-palette-card" onclick="copyColor(\''+escapeHTML(color)+'\')"><div class="color-palette-swatch" style="background:'+color+';"></div><div class="color-palette-info"><div class="color-palette-hex">'+escapeHTML(color)+'</div></div></div>';});html+='</div></div>';if(Object.keys(grouped.families).length>0){html+='<div class="color-families">';Object.keys(grouped.families).forEach(function(f){if(grouped.families[f].length>0){html+='<div class="color-family"><div class="color-family-header"><div class="color-family-name">'+f+'</div><div class="color-family-count">'+grouped.families[f].length+' colors</div></div><div class="color-family-swatches">';grouped.families[f].forEach(function(c){html+='<div class="color-swatch-item" style="background:'+c+';" onclick="copyColor(\''+escapeHTML(c)+'\')"><span class="color-hex">'+escapeHTML(c)+'</span></div>';});html+='</div></div>';}});html+='</div>';}body.innerHTML=html;}
+            modal.classList.add('open');
+        };
+        window.closeColorModal=function(){document.getElementById('colorModal').classList.remove('open');};
+        window.copyColor=function(c){navigator.clipboard.writeText(c).then(function(){showToast('Color copied!','copy');});};
+        window.exportColorsAsCSS=function(){var g=groupColorsByFamily(extractedColors);var css=':root {\n';g.primary.forEach(function(c,i){css+='  --color-'+(i+1)+': '+c+';\n';});css+='}';triggerDL(css,'colors.css','text/css');showToast('Exported!','download');};
+        window.copyAllColors=function(){var g=groupColorsByFamily(extractedColors);navigator.clipboard.writeText(g.primary.join('\n')).then(function(){showToast('All colors copied!','copy');});};
+
+        function escapeHTML(s){ return String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;'); }
+
+        // ── VIDEO OBSERVER ──
+        function setupVideoObserver(){
+            if(!videoElement||!videoSection)return;
+            var obs=new IntersectionObserver(function(entries){entries.forEach(function(e){if(e.isIntersecting){var p=videoElement.play();if(p)p.catch(function(){});}else{videoElement.pause();}});},{threshold:0.5});
+            obs.observe(videoSection);
+        }
+
+        // ── DB FUNCTIONS ──
+        function loadRecentFromDB(){
+            var xhr=new XMLHttpRequest();xhr.open('GET','/db_cache.php?action=get_today_top&limit=4',true);xhr.timeout=5000;
+            xhr.onload=function(){if(xhr.status===200){try{var d=JSON.parse(xhr.responseText);if(d.success&&d.data&&d.data.length>0){renderRecentCards(d.data,true);return;}}catch(e){}}renderFallbackRecent();};
+            xhr.onerror=xhr.ontimeout=function(){renderFallbackRecent();};xhr.send();
+        }
+        function renderFallbackRecent(){renderRecentCards([{url:'https://vercel.com',title:'Vercel',clones:'156',time:Date.now()-3600000,thumb:'/img/img5.png'},{url:'https://github.com',title:'GitHub',clones:'142',time:Date.now()-7200000,thumb:'/img/img6.png'},{url:'https://netlify.com',title:'Netlify',clones:'98',time:Date.now()-10800000,thumb:'/img/img7.png'},{url:'https://cloneanyweb.site',title:'Cloners Ai',clones:'87',time:Date.now()-14400000,thumb:'/img/img8.png'}],true);}
+        function loadTrendingFromDB(){var xhr=new XMLHttpRequest();xhr.open('GET','/db_cache.php?action=get_trending',true);xhr.timeout=5000;xhr.onload=function(){if(xhr.status===200){try{var d=JSON.parse(xhr.responseText);if(d.success&&d.data&&d.data.length>0){TRENDING=d.data;}}catch(e){}}renderTrending();};xhr.onerror=xhr.ontimeout=function(){renderTrending();};xhr.send();}
+        function saveCloneToDB(url,title,html){try{var xhr=new XMLHttpRequest();xhr.open('POST','/db_cache.php?action=save_clone',true);xhr.setRequestHeader('Content-Type','application/json');xhr.send(JSON.stringify({url:url,title:title,hostname:hostnameOf(url),previewHtml:html?html.substring(0,65536):null}));}catch(e){}}
+
+        // ── AUTH ──
+        function initAuth(){
+            var xhr=new XMLHttpRequest();xhr.open('GET','/auth.php?action=me',true);
+            xhr.onload=function(){if(xhr.status===200){try{var d=JSON.parse(xhr.responseText);if(d.loggedIn&&d.user){_authUser=d.user;if(!_authUser.usage)_authUser.usage={fetch:0,liveEdit:0,aiEdit:0};applyAuthState(d.user);}else{_authUser=null;showLoggedOutState();}}catch(e){}}updateGateOverlays();updateProxyNote();refreshQuotaUI();updateUsageLabels();};
+            xhr.onerror=function(){updateGateOverlays();};xhr.send();
+        }
+        function showLoggedOutState(){
+            var s=document.getElementById('navSignInBtn'),u=document.getElementById('navUserBtn'),ds=document.getElementById('ddSignInBtn'),du=document.getElementById('ddUserRow');
+            if(s)s.style.display='inline-flex';if(u)u.style.display='none';if(ds)ds.style.display='flex';if(du)du.style.display='none';
+            showCrownBadges(false);
+    var nb=document.getElementById('navDashboardBtn');
+    var db=document.getElementById('ddDashboardBtn');
+    if(nb)nb.style.display='none';
+    if(db)db.style.display='none';refreshQuotaUI();updateUsageLabels();
+        }
+        function applyAuthState(user){
+            var s=document.getElementById('navSignInBtn'),u=document.getElementById('navUserBtn');if(s)s.style.display='none';
+            if(u){u.style.display='inline-flex';var av=document.getElementById('navUserAvatar'),nm=document.getElementById('navUserName');if(av)av.src=user.picture||'';if(nm)nm.textContent=user.name?user.name.split(' ')[0]:'User';}
+            var ds=document.getElementById('ddSignInBtn'),du=document.getElementById('ddUserRow');if(ds)ds.style.display='none';
+            if(du){du.style.display='flex';var da=document.getElementById('ddUserAvatar'),dn=document.getElementById('ddUserName'),de=document.getElementById('ddUserEmail');if(da)da.src=user.picture||'';if(dn)dn.textContent=user.name||'User';if(de)de.textContent=user.email||'';}
+            var ua=document.getElementById('udropAvatar'),un=document.getElementById('udropName'),ue=document.getElementById('udropEmail');if(ua)ua.src=user.picture||'';if(un)un.textContent=user.name||'User';if(ue)ue.textContent=user.email||'';
+            var pa=document.getElementById('upAvatar'),pn=document.getElementById('upName'),pe=document.getElementById('upEmail');if(pa)pa.src=user.picture||'';if(pn)pn.textContent=user.name||'User';if(pe)pe.textContent=user.email||'';
+            try{var rec=JSON.parse(localStorage.getItem('wc_recent')||'[]');var cc=document.getElementById('upCloneCount');if(cc)cc.textContent=rec.length||'0';}catch(ex){}
+            var sc=document.getElementById('upSessionCount');if(sc){var s2=parseInt(sessionStorage.getItem('caw_sessions')||'0')+1;sessionStorage.setItem('caw_sessions',s2);sc.textContent=s2;}
+             var isPro = user.plan==='pro'||user.plan==='proplus';
+    showCrownBadges(isPro);
+    var nb=document.getElementById('navDashboardBtn');
+    var db=document.getElementById('ddDashboardBtn');
+    if(nb)nb.style.display=isPro?'inline-flex':'none';
+    if(db)db.style.display=isPro?'flex':'none';refreshQuotaUI();updateUsageLabels();
+        }
+        function showCrownBadges(show){['navCrownBadge','ddCrownBadge','udropCrownBadge'].forEach(function(id){var el=document.getElementById(id);if(el)el.style.display=show?'flex':'none';});}
+        function refreshQuotaUI(){
+            var fl=getLimit('fetch'),el=getLimit('liveEdit'),al=getLimit('aiEdit');
+            var fu=getUsage('fetch'),eu=getUsage('liveEdit'),au=getUsage('aiEdit');
+            var fc=document.getElementById('udropFetchCount'),fb=document.getElementById('udropFetchBar');
+            var ec=document.getElementById('udropEditCount'),eb=document.getElementById('udropEditBar');
+            var ac=document.getElementById('udropAICount'),ab=document.getElementById('udropAIBar');
+            if(fc)fc.textContent=fu+'/'+fl;if(fb)fb.style.width=Math.min(100,(fu/fl*100)||0)+'%';
+            if(ec)ec.textContent=eu+'/'+el;if(eb)eb.style.width=(el>0?Math.min(100,eu/el*100):0)+'%';
+            if(ac)ac.textContent=au+'/'+al;if(ab)ab.style.width=(al>0?Math.min(100,au/al*100):0)+'%';
+            var uc=document.getElementById('udropClones'),ued=document.getElementById('udropEdits'),uai=document.getElementById('udropAI');
+            if(uc)uc.textContent=fu;if(ued)ued.textContent=eu;if(uai)uai.textContent=au;
+            var upfn=document.getElementById('upFetchNums'),upfb=document.getElementById('upFetchBar');
+            var upen=document.getElementById('upEditNums'),upeb=document.getElementById('upEditBar');
+            var upan=document.getElementById('upAINums'),upab=document.getElementById('upAIBar');
+            if(upfn)upfn.textContent=fu+' / '+fl;if(upfb)upfb.style.width=Math.min(100,(fu/fl*100)||0)+'%';
+            if(upen)upen.textContent=eu+' / '+el;if(upeb)upeb.style.width=(el>0?Math.min(100,eu/el*100):0)+'%';
+            if(upan)upan.textContent=au+' / '+al;if(upab)upab.style.width=(al>0?Math.min(100,au/al*100):0)+'%';
+            var lec=document.getElementById('liveEditCount'),aec=document.getElementById('aiEditCount');
+            if(lec)lec.textContent=_authUser?('Live edits: '+eu+'/'+el):'Login required';
+            if(aec)aec.textContent=_authUser?('AI edits: '+au+'/'+al):'Login required';
+            updateUsageLabels();
+        }
+        function updateProxyNote(){
+            var note=document.getElementById('proxyNote');if(!note)return;
+            var modes={website:'Fetching website',images:'Extracting images',colors:'Extracting colors'};
+            var modeText=modes[currentFetchMode]||'Fetching';
+            if(!_authUser){var fu=getUsage('fetch'),fl=LIMITS.guest.fetch,rem=fl-fu;note.innerHTML='<i class="fa-solid fa-circle-info" style="color:var(--accent);"></i> '+modeText+' — <strong style="color:var(--accent);">'+rem+' of '+fl+' free fetches</strong> left. <a href="#" onclick="openLoginModal();return false;" style="color:var(--accent);">Sign in</a> for more.';}
+            else{var fu=getUsage('fetch'),fl=getLimit('fetch'),rem=fl-fu;note.innerHTML='<i class="fa-solid fa-circle-check" style="color:var(--accent);"></i> '+modeText+' — <strong style="color:var(--accent);">'+rem+' of '+fl+' fetches</strong> left this month.';}
+        }
+
+        function _setGateSignIn(gate,btn,titleId,descId,reason,titleTxt,descTxt){if(!gate)return;gate.style.display='flex';document.getElementById(titleId).textContent=titleTxt;document.getElementById(descId).textContent=descTxt;btn.innerHTML='<i class="fa-brands fa-google"></i> Sign in Free';btn.style.background='';btn.onclick=function(){window.openLoginModal(reason);};}
+        function _setGateUpgrade(gate,btn,titleId,descId,titleTxt,descTxt){if(!gate)return;gate.style.display='flex';document.getElementById(titleId).textContent=titleTxt;document.getElementById(descId).textContent=descTxt;btn.innerHTML='<i class="fa-solid fa-tag"></i> Upgrade Plan';btn.style.background='var(--accent2)';btn.onclick=function(){window.location.href='https://cloneanyweb.site/public/pricing.html';};}
+        function updateGateOverlays(){
+            if(!document.getElementById('wsOverlay').classList.contains('open'))return;
+            var lg=document.getElementById('liveGate'),ag=document.getElementById('aiGate'),lb=document.getElementById('liveGateBtn'),ab=document.getElementById('aiGateBtn');
+            if(!_authUser){_setGateSignIn(lg,lb,'liveGateTitle','liveGateDesc','live_edit','Sign in to use Live Edit','Get 5 free edits/month.');_setGateSignIn(ag,ab,'aiGateTitle','aiGateDesc','ai_edit','Sign in to use AI Editor','Get 3 free AI edits/month.');}
+            else{var eu=getUsage('liveEdit'),el=getLimit('liveEdit'),au=getUsage('aiEdit'),al=getLimit('aiEdit');if(eu>=el){_setGateUpgrade(lg,lb,'liveGateTitle','liveGateDesc','Monthly live edit limit reached','Upgrade for unlimited.');}else{if(lg)lg.style.display='none';}if(au>=al){_setGateUpgrade(ag,ab,'aiGateTitle','aiGateDesc','Monthly AI edit limit reached','Upgrade for unlimited.');}else{if(ag)ag.style.display='none';}}
+        }
+
+        window.openLoginModal=function(reason){
+            _loginReason=reason||'';var re=document.getElementById('loginReason'),rt=document.getElementById('loginReasonText');
+            var msgs={live_edit:'Live edit requires a free account.',ai_edit:'AI editor requires a free account.',fetch_limit:'You\'ve used your free fetches. Sign in for more.'};
+            if(msgs[reason]){re.classList.add('show');rt.textContent=msgs[reason];}else{re.classList.remove('show');}
+            document.getElementById('loginModal').classList.add('open');
+        };
+        window.closeLoginModal=function(){document.getElementById('loginModal').classList.remove('open');};
+        document.getElementById('loginModal').addEventListener('click',function(e){if(e.target===this)closeLoginModal();});
+        document.addEventListener('keydown',function(e){if(e.key==='Escape'){if(document.getElementById('loginModal').classList.contains('open')){closeLoginModal();return;}closeUserPanel();closeUserDropdown();}});
+
+        window.toggleUserDropdown=function(e){e.stopPropagation();var dd=document.getElementById('userDropdown');if(dd.classList.contains('open')){dd.classList.remove('open');}else{refreshQuotaUI();dd.classList.add('open');}};
+        window.closeUserDropdown=function(){document.getElementById('userDropdown').classList.remove('open');};
+        document.addEventListener('click',function(e){var dd=document.getElementById('userDropdown'),btn=document.getElementById('navUserBtn');if(dd&&btn&&!dd.contains(e.target)&&!btn.contains(e.target))dd.classList.remove('open');});
+        window.openUserPanel=function(){refreshQuotaUI();document.getElementById('userPanel').classList.add('open');document.getElementById('userPanelOverlay').classList.add('open');document.body.style.overflow='hidden';};
+        window.closeUserPanel=function(){document.getElementById('userPanel').classList.remove('open');document.getElementById('userPanelOverlay').classList.remove('open');document.body.style.overflow='';};
+        window.doLogout=function(){window.location.href='https://cloneanyweb.site/auth.php?action=logout';};
+
+        // ── HAMBURGER ──
+        function initHamburger(){
+            var btn=document.getElementById('hamBtn'),dd=document.getElementById('navDropdown');
+            btn.addEventListener('click',function(e){e.stopPropagation();var open=btn.classList.toggle('open');dd.classList.toggle('open',open);});
+            document.addEventListener('click',function(e){if(!btn.contains(e.target)&&!dd.contains(e.target)){btn.classList.remove('open');dd.classList.remove('open');}});
+            dd.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){btn.classList.remove('open');dd.classList.remove('open');});});
+        }
+
+        // ── CAROUSELS ──
+        function initMobileCarousels(){if(window.innerWidth>768)return;setupCarousel('trendingGrid','trendingDots');setupCarousel('recentList','recentDots');}
+        function setupCarousel(gridId,dotsId){
+            var grid=document.getElementById(gridId),dc=document.getElementById(dotsId);
+            if(!grid||!dc)return;
+            dc.style.display='flex';
+            var cards=grid.children;if(!cards.length)return;
+            for(var i=0;i<cards.length;i++){(function(i){var dot=document.createElement('div');dot.className='carousel-dot'+(i===0?' active':'');dot.dataset.index=i;dot.addEventListener('click',function(){cards[parseInt(this.dataset.index)].scrollIntoView({behavior:'smooth',block:'nearest',inline:'start'});});dc.appendChild(dot);})(i);}
+            grid.addEventListener('scroll',function(){var sp=grid.scrollLeft,cw=(cards[0]?cards[0].offsetWidth:280)+16;var ai=Math.round(sp/cw);if(ai>=cards.length)ai=cards.length-1;Array.from(dc.children).forEach(function(dot,idx){dot.classList.toggle('active',idx===ai);});});
+        }
+
+        // ── EVENT LISTENERS ──
+        document.getElementById('fetchBtn').addEventListener('click',fetchSite);
+        document.getElementById('urlInput').addEventListener('keydown',function(e){if(e.key==='Enter')fetchSite();});
+        document.getElementById('btnBack').addEventListener('click',closeWorkspace);
+        document.getElementById('btnCopy').addEventListener('click',copyCode);
+        document.getElementById('btnSaveCode').addEventListener('click',saveCodeEdits);
+        document.getElementById('btnDownloadHTML').addEventListener('click',function(){dlHTML(rawHTML);});
+        document.getElementById('btnDownloadZip').addEventListener('click',function(){buildZip(rawHTML);});
+        document.getElementById('btnDeploy').addEventListener('click',deployToServer);
+        document.getElementById('btnSave').addEventListener('click',saveEdits);
+        document.getElementById('btnCloseModal').addEventListener('click',closeModal);
+        document.getElementById('btnModalCancel').addEventListener('click',closeModal);
+        document.getElementById('btnModalApply').addEventListener('click',applyEdit);
+        document.getElementById('editModal').addEventListener('click',function(e){if(e.target===this)closeModal();});
+        document.getElementById('aiSendBtn').addEventListener('click',sendAiPrompt);
+        document.getElementById('btnAiUndo').addEventListener('click',undoAiChange);
+        document.getElementById('btnApplyAi').addEventListener('click',applyAiToSite);
+        document.getElementById('aiPrompt').addEventListener('keydown',function(e){if(e.key==='Enter'&&!e.shiftKey){e.preventDefault();sendAiPrompt();}});
+        document.querySelectorAll('.ai-quick-btn').forEach(function(btn){btn.addEventListener('click',function(){document.getElementById('aiPrompt').value=this.textContent;sendAiPrompt();});});
+
+        document.querySelectorAll('.ws-tab').forEach(function(btn){
+            btn.addEventListener('click',function(){
+                var tab=btn.dataset.wsTab;
+                document.querySelectorAll('.ws-tab').forEach(function(b){b.classList.remove('active');});
+                document.querySelectorAll('.ws-panel').forEach(function(p){p.classList.remove('active');});
+                btn.classList.add('active');
+                document.getElementById(tab+'Panel').classList.add('active');
+                if(tab==='code'&&aceEditor){setTimeout(function(){aceEditor.resize();aceEditor.setValue(rawHTML,-1);},50);}
+                if(tab==='ai'){setAIDevice('desktop');if(aiChatCollapsed)toggleAIChat();}
+                updateGateOverlays();updateLimitBanner(tab);
+            });
+        });
+
+        function saveCodeEdits(){
+            if(!aceEditor){showToast('Editor not ready','exclamation-circle');return;}
+            var newHTML=aceEditor.getValue();
+            if(!newHTML){showToast('No content','exclamation-circle');return;}
+            rawHTML=newHTML;aiWorkingHTML=rawHTML;
+            document.getElementById('previewFrame').srcdoc=buildPreviewHTML(rawHTML);
+            loadEditFrame(rawHTML);
+            document.getElementById('aiPreviewFrame').srcdoc=buildPreviewHTML(rawHTML);
+            showToast('Code saved!','check-circle');
+        }
+
+        function updateLimitBanner(tab){
+            var banner=document.getElementById('limitBanner'),msg=document.getElementById('limitBannerMsg');
+            banner.className='limit-banner';if(!_authUser)return;
+            if(tab==='live'){var eu=getUsage('liveEdit'),el=getLimit('liveEdit'),rem=el-eu;if(eu>=el){banner.className='limit-banner show exhausted';msg.innerHTML='<i class="fa-solid fa-lock"></i> Monthly live edit limit reached. <a href="https://cloneanyweb.site/public/pricing.html">Upgrade.</a>';}else if(rem<=2){banner.className='limit-banner show warn';msg.innerHTML='<i class="fa-solid fa-triangle-exclamation"></i> Only '+rem+' live edit'+(rem===1?'':'s')+' remaining. <a href="https://cloneanyweb.site/public/pricing.html">Upgrade.</a>';}}
+            else if(tab==='ai'){var au=getUsage('aiEdit'),al=getLimit('aiEdit'),arem=al-au;if(au>=al){banner.className='limit-banner show exhausted';msg.innerHTML='<i class="fa-solid fa-lock"></i> Monthly AI edit limit reached. <a href="https://cloneanyweb.site/public/pricing.html">Upgrade.</a>';}else if(arem<=1){banner.className='limit-banner show warn';msg.innerHTML='<i class="fa-solid fa-triangle-exclamation"></i> Only '+arem+' AI edit'+(arem===1?'':'s')+' remaining. <a href="https://cloneanyweb.site/public/pricing.html">Upgrade.</a>';}}
+        }
+
+        // ── CARDS ──
+        var cardIdCounter=0;
+        function makeSiteCard(opts){
+            var card=document.createElement('div');card.className='site-card';
+            var hostname=hostnameOf(opts.url);
+            var hotBadge=opts.hot?'<span class="hot-badge"><i class="fa-solid fa-fire"></i> HOT</span>':'';
+            var delBtn=opts.deletable?'<button class="site-card-del" data-idx="'+opts.idx+'" title="Remove"><i class="fa-solid fa-xmark"></i></button>':'';
+            var thumb=opts.thumb||thumbnailImages[Math.floor(Math.random()*thumbnailImages.length)];
+            card.innerHTML=hotBadge+delBtn+
+                '<div class="site-card-browser"><span class="sc-dot sc-dot-r"></span><span class="sc-dot sc-dot-y"></span><span class="sc-dot sc-dot-g"></span><span class="sc-url-bar">'+esc(hostname)+'</span></div>'+
+                '<div class="site-card-thumb"><img src="'+thumb+'" alt="'+esc(opts.title)+'"><div class="site-card-thumb-overlay"></div></div>'+
+                '<div class="site-card-info"><span class="site-card-badge '+opts.badgeClass+'"><i class="'+opts.badgeIcon+'"></i>'+opts.badge+'</span><div class="site-card-title">'+esc(opts.title)+'</div><div class="site-card-url">'+esc(opts.url)+'</div>'+
+                '<div class="site-card-meta"><span class="site-card-sub"><i class="fa-solid fa-arrow-rotate-right"></i>'+opts.sub+'</span><button class="site-card-btn"><i class="'+opts.actionIcon+'"></i>'+opts.actionLabel+'</button></div></div>';
+            return card;
+        }
+
+        function renderTrending(){
+            var grid=document.getElementById('trendingGrid');grid.innerHTML='';
+            TRENDING.forEach(function(t,i){
+                var card=makeSiteCard({url:t.url,title:t.title,badge:' Trending',badgeIcon:'fa-solid fa-fire-flame-curved',badgeClass:'green',sub:' '+(t.clones||'1K')+' clones',hot:t.hot||false,deletable:false,actionLabel:' Clone',actionIcon:'fa-solid fa-clone',thumb:t.thumb||thumbnailImages[i%thumbnailImages.length]});
+                card.querySelector('.site-card-btn').addEventListener('click',function(e){e.stopPropagation();scrollToInputAndFetch(t.url);});
+                card.addEventListener('click',function(e){if(e.target.closest('.site-card-btn'))return;scrollToInputAndFetch(t.url);});
+                grid.appendChild(card);
+            });
+            if(window.innerWidth<=768)initMobileCarousels();
+        }
+
+        function renderRecent(){
+            var list=document.getElementById('recentList'),empty=document.getElementById('emptyRecent');
+            list.innerHTML='';
+            if(!recentSites.length){empty.style.display='block';return;}
+            empty.style.display='none';
+            recentSites.forEach(function(site,idx){
+                var card=makeSiteCard({url:site.url,title:site.title,badge:' '+timeAgo(site.time),badgeIcon:'fa-solid fa-clock',badgeClass:'purple',sub:' '+hostnameOf(site.url),hot:false,deletable:true,idx:idx,actionLabel:' Open',actionIcon:'fa-solid fa-arrow-up-right-from-square',thumb:thumbnailImages[idx%thumbnailImages.length]});
+                card.querySelector('.site-card-del').addEventListener('click',function(e){e.stopPropagation();recentSites.splice(parseInt(this.dataset.idx),1);try{localStorage.setItem('wc_recent',JSON.stringify(recentSites));}catch(ex){}renderRecent();});
+                card.querySelector('.site-card-btn').addEventListener('click',function(e){e.stopPropagation();scrollToInputAndFetch(site.url);});
+                card.addEventListener('click',function(e){if(e.target.closest('.site-card-btn')||e.target.closest('.site-card-del'))return;scrollToInputAndFetch(site.url);});
+                list.appendChild(card);
+            });
+        }
+
+        function renderRecentCards(data,isGlobal){
+            var list=document.getElementById('recentList'),empty=document.getElementById('emptyRecent');
+            list.innerHTML='';
+            if(!data||!data.length){if(!recentSites.length)empty.style.display='block';else renderRecent();return;}
+            empty.style.display='none';
+            data.forEach(function(site,idx){
+                var card=makeSiteCard({url:site.url,title:site.title||hostnameOf(site.url),badge:isGlobal?' '+fmtTimeAgo(site.time):' '+timeAgo(site.time),badgeIcon:'fa-solid fa-clock',badgeClass:'purple',sub:' '+(site.clones||'1')+(parseInt(site.clones)===1?' clone':' clones'),hot:false,deletable:false,idx:idx,actionLabel:' Open',actionIcon:'fa-solid fa-arrow-up-right-from-square',thumb:site.thumb||thumbnailImages[idx%thumbnailImages.length]});
+                card.querySelector('.site-card-btn').addEventListener('click',function(e){e.stopPropagation();scrollToInputAndFetch(site.url);});
+                card.addEventListener('click',function(e){if(e.target.closest('.site-card-btn'))return;scrollToInputAndFetch(site.url);});
+                list.appendChild(card);
+            });
+            if(window.innerWidth<=768)initMobileCarousels();
+        }
+
+        function fmtTimeAgo(ts){if(!ts)return 'recently';var s=Math.floor((Date.now()-ts)/1000);if(s<60)return 'just now';if(s<3600)return Math.floor(s/60)+'m ago';if(s<86400)return Math.floor(s/3600)+'h ago';return Math.floor(s/86400)+'d ago';}
+        function timeAgo(ts){return fmtTimeAgo(ts);}
+
+        function scrollToInputAndFetch(url){
+            var input=document.getElementById('urlInput');input.value=url;
+            window.scrollTo({top:0,behavior:'smooth'});
+            setTimeout(function(){
+                var wrap=document.querySelector('.input-wrap');
+                wrap.style.borderColor='var(--accent)';wrap.style.boxShadow='0 0 0 6px rgba(0,255,204,0.18)';
+                setTimeout(function(){wrap.style.borderColor='';wrap.style.boxShadow='';fetchSite();},400);
+            },300);
+        }
+
+        // ── FETCH OVERLAY ──
+        var _fov=null;
+        function showFetchOverlay(url){
+            if(_fov)return;
+            var ov=document.createElement('div');ov.id='fetchOverlay';
+            ov.innerHTML='<div class="fov-backdrop"></div><div class="fov-card"><div class="fov-orb-wrap"><div class="fov-orb"><div class="fov-orb-ring r1"></div><div class="fov-orb-ring r2"></div><div class="fov-orb-ring r3"></div><i class="fa-solid fa-bolt fov-icon"></i></div></div><div class="fov-title">Cloning <span class="fov-hostname">'+escapeHTML(hostnameOf(url))+'</span></div><div class="fov-steps"><div class="fov-step pending" id="fovS1"><span class="fov-step-dot"></span><span>Connecting to server</span></div><div class="fov-step pending" id="fovS2"><span class="fov-step-dot"></span><span>Fetching HTML source</span></div><div class="fov-step pending" id="fovS3"><span class="fov-step-dot"></span><span>Resolving assets &amp; links</span></div><div class="fov-step pending" id="fovS4"><span class="fov-step-dot"></span><span>Building workspace</span></div></div><div class="fov-bar-wrap"><div class="fov-bar" id="fovBar"></div></div><div class="fov-sub" id="fovSub">Initializing...</div></div>';
+            document.body.appendChild(ov);_fov=ov;
+            requestAnimationFrame(function(){ov.classList.add('fov-visible');});
+            setTimeout(function(){setFovStep(1,5);},150);
+        }
+        function setFovStep(step,pct){if(!_fov)return;for(var i=1;i<=4;i++){var el=document.getElementById('fovS'+i);if(!el)continue;el.className='fov-step '+(i<step?'done':(i===step?'active':'pending'));}var bar=document.getElementById('fovBar');if(bar)bar.style.width=(pct||((step-1)*25+5))+'%';}
+        function updateFovSub(msg){var el=document.getElementById('fovSub');if(el)el.textContent=msg;}
+        function hideFetchOverlay(success){
+            if(!_fov)return;
+            if(success){setFovStep(5,100);for(var i=1;i<=4;i++){var el=document.getElementById('fovS'+i);if(el)el.className='fov-step done';}updateFovSub('Done! Opening workspace...');}
+            setTimeout(function(){if(_fov){_fov.classList.remove('fov-visible');setTimeout(function(){if(_fov){_fov.remove();_fov=null;}},400);}},success?700:200);
+        }
+
+        // ══════════════════════════════════════════════════
+        // FIXED SCRAPER — Pure proxy-based, reliable cloning
+        // ══════════════════════════════════════════════════
+
+        var TRENDING=[
+            {title:'Apple',url:'https://apple.com',clones:'12.4K',hot:true,thumb:'/img/img1.png'},
+            {title:'NasirWeb Online',url:'https://nasirweb.online',clones:'8.2K',hot:true,thumb:'/img/img2.png'},
+            {title:'Smashing Magazine',url:'https://smashingmagazine.com',clones:'5.7K',hot:false,thumb:'/img/img3.png'},
+            {title:'Wikipedia',url:'https://wikipedia.org',clones:'4.2K',hot:true,thumb:'/img/img4.png'},
+            {title:'Example.com',url:'https://example.com',clones:'3.8K',hot:false,thumb:'/img/img5.png'},
+            {title:'GitHub',url:'https://github.com',clones:'3.1K',hot:true,thumb:'/img/img6.png'},
+            {title:'MDN Web Docs',url:'https://developer.mozilla.org',clones:'2.7K',hot:false,thumb:'/img/img7.png'},
+            {title:'CSS-Tricks',url:'https://css-tricks.com',clones:'2.1K',hot:false,thumb:'/img/img8.png'}
+        ];
+
+        function isUsableHTML(html) {
+            if (!html || html.length < 200) return false;
+            var lower = html.toLowerCase();
+            return lower.indexOf('<html') !== -1 ||
+                   lower.indexOf('<!doctype') !== -1 ||
+                   lower.indexOf('<body') !== -1 ||
+                   lower.indexOf('<head') !== -1 ||
+                   lower.indexOf('<div') !== -1;
+        }
+
+        function isJSShell(html) {
+            if (!html) return false;
+            var noScript = html.replace(/<script[\s\S]*?<\/script>/gi, '');
+            var noTags = noScript.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
+            var lower = html.toLowerCase();
+            var hasSPARoot = /<div[^>]*id=["'](root|app|__next|__nuxt|application)["'][^>]*>\s*<\/div>/i.test(html);
+            var hasSPASignals = lower.indexOf('_next/static') !== -1 || lower.indexOf('__nuxt') !== -1;
+            return (hasSPARoot && noTags.length < 400) || (hasSPASignals && noTags.length < 300);
+        }
+
+        // Fetch with XHR helper
+        function xhrGet(url, timeout, responseType, cb) {
+            var xhr = new XMLHttpRequest();
+            xhr.open('GET', url, true);
+            xhr.timeout = timeout;
+            if (responseType) xhr.responseType = responseType;
+            xhr.onload = function() {
+                if (xhr.status >= 200 && xhr.status < 400) {
+                    cb(null, responseType ? xhr.response : xhr.responseText);
+                } else {
+                    cb('HTTP ' + xhr.status, null);
+                }
+            };
+            xhr.onerror = function() { cb('Network error', null); };
+            xhr.ontimeout = function() { cb('Timeout', null); };
+            xhr.send();
+        }
+
+        // SCRAPER METHODS — ordered by reliability, pure proxy-based + free CORS fallbacks
+        var SCRAPERS = [
+            // 1. Your main proxy — most reliable
+            {
+                name: 'Main Proxy',
+                fn: function(url, cb) {
+                    xhrGet('/proxy.php?url=' + encodeURIComponent(url), 20000, null, function(err, html) {
+                        cb(err, html);
+                    });
+                }
+            },
+            // 2. Proxy with extra headers hint
+            {
+                name: 'Proxy (enhanced)',
+                fn: function(url, cb) {
+                    xhrGet('/proxy.php?url=' + encodeURIComponent(url) + '&mode=full&js=1', 20000, null, function(err, html) {
+                        cb(err, html);
+                    });
+                }
+            },
+            // 3. Your JS renderer (if you have fetch-js.php)
+            {
+                name: 'JS Renderer',
+                fn: function(url, cb) {
+                    xhrGet('/fetch-js.php?url=' + encodeURIComponent(url), 35000, null, function(err, html) {
+                        cb(err, html);
+                    });
+                }
+            },
+            // 4. AllOrigins — free, reliable CORS proxy
+            {
+                name: 'AllOrigins',
+                fn: function(url, cb) {
+                    xhrGet('https://api.allorigins.win/raw?url=' + encodeURIComponent(url), 15000, null, function(err, html) {
+                        cb(err, html);
+                    });
+                }
+            },
+            // 5. AllOrigins JSON endpoint (sometimes works when raw doesn't)
+            {
+                name: 'AllOrigins JSON',
+                fn: function(url, cb) {
+                    xhrGet('https://api.allorigins.win/get?url=' + encodeURIComponent(url), 15000, null, function(err, resp) {
+                        if (err || !resp) { cb(err||'empty', null); return; }
+                        try { var d = JSON.parse(resp); cb(null, d.contents||null); }
+                        catch(e) { cb('parse error', null); }
+                    });
+                }
+            },
+            // 6. corsproxy.io — free and fast
+            {
+                name: 'CORSProxy.io',
+                fn: function(url, cb) {
+                    xhrGet('https://corsproxy.io/?' + encodeURIComponent(url), 15000, null, function(err, html) {
+                        cb(err, html);
+                    });
+                }
+            },
+            // 7. thingproxy — free proxy
+            {
+                name: 'ThingProxy',
+                fn: function(url, cb) {
+                    xhrGet('https://thingproxy.freeboard.io/fetch/' + url, 15000, null, function(err, html) {
+                        cb(err, html);
+                    });
+                }
+            },
+            // 8. Jina Reader — works well for article/content sites
+            {
+                name: 'Jina Reader',
+                fn: function(url, cb) {
+                    var xhr = new XMLHttpRequest();
+                    xhr.open('GET', 'https://r.jina.ai/' + url, true);
+                    xhr.timeout = 20000;
+                    xhr.setRequestHeader('X-Return-Format', 'html');
+                    xhr.onload = function() {
+                        if (xhr.status >= 200 && xhr.status < 400 && xhr.responseText && xhr.responseText.length > 200) {
+                            cb(null, xhr.responseText);
+                        } else { cb('HTTP ' + xhr.status, null); }
+                    };
+                    xhr.onerror = xhr.ontimeout = function() { cb('error', null); };
+                    xhr.send();
+                }
+            },
+            // 9. htmlpreview / proxy via github raw (last resort)
+            {
+                name: 'Proxy v3',
+                fn: function(url, cb) {
+                    xhrGet('/proxy.php?url=' + encodeURIComponent(url) + '&retry=1&ua=desktop', 25000, null, function(err, html) {
+                        cb(err, html);
+                    });
+                }
+            }
+        ];
+
+        function tryAllScrapers(url, cb) {
+            tryNextScraper(url, 0, false, cb);
+        }
+
+        function tryNextScraper(url, idx, skipToJS, cb) {
+            if (idx >= SCRAPERS.length) {
+                cb(null, 'All scrapers failed');
+                return;
+            }
+
+            var method = SCRAPERS[idx];
+            updateFovSub('Trying ' + method.name + '... (' + (idx + 1) + '/' + SCRAPERS.length + ')');
+            setFovStep(2, 10 + Math.round(idx / SCRAPERS.length * 50));
+
+            method.fn(url, function(err, html) {
+                if (!err && html && isUsableHTML(html)) {
+                    // Got HTML — check if it's a JS-only shell
+                    if (isJSShell(html) && !skipToJS) {
+                        updateFovSub('JS framework detected, trying JS renderer...');
+                        // Skip to JS Renderer (index 2)
+                        if (idx < 2) {
+                            tryNextScraper(url, 2, true, cb);
+                        } else {
+                            // Already tried JS renderer, continue normally
+                            tryNextScraper(url, idx + 1, true, cb);
+                        }
+                        return;
+                    }
+                    setFovStep(3, 70);
+                    updateFovSub('✓ Captured via ' + method.name);
+                    cb(html, null);
+                } else {
+                    // This scraper failed, try next
+                    tryNextScraper(url, idx + 1, skipToJS, cb);
+                }
+            });
+        }
+
+        // ── MAIN FETCH ──
+        function fetchSite(){
+            var input=document.getElementById('urlInput');var url=input.value.trim();
+            if(!url){showMainStatus('error','Please enter a URL');return;}
+            if(!/^https?:\/\//i.test(url))url='https://'+url;
+            url=url.replace(/\/+$/,'');input.value=url;currentURL=url;
+
+            if(!_authUser&&!canDo('fetch')){openLoginModal('fetch_limit');return;}
+
+            showFetchOverlay(url);
+            document.getElementById('fetchBtn').disabled=true;
+            incUsage('fetch');updateProxyNote();refreshQuotaUI();updateUsageLabels();
+
+            tryAllScrapers(url,function(html,err){
+                document.getElementById('fetchBtn').disabled=false;
+                if(err||!html){
+                    hideFetchOverlay(false);
+                    showMainStatus('error','Could not fetch this website. Make sure your proxy.php is working correctly.');
+                    return;
+                }
+                if(currentFetchMode==='images'){extractedImages=extractImagesFromHTML(html,url);hideFetchOverlay(true);showImageModal();}
+                else if(currentFetchMode==='colors'){extractedColors=extractColorsFromHTML(html);hideFetchOverlay(true);showColorModal();}
+                else{processFetchedHTML(html,url);}
+            });
+        }
+
+        function processFetchedHTML(html,url){
+            setFovStep(3,70);updateFovSub('Processing HTML and assets...');
+            rawHTML=processHTML(html,url);aiWorkingHTML=rawHTML;assetMap={};localImages={};
+            collectAssets(rawHTML,url);
+            setFovStep(4,88);updateFovSub('Building workspace...');
+            try{var _pd=new DOMParser();var _dc=_pd.parseFromString(rawHTML,'text/html');currentTitle=_dc.title||hostnameOf(url);}catch(e){currentTitle=hostnameOf(url);}
+            setTimeout(function(){hideFetchOverlay(true);openWorkspace(url,rawHTML);saveCloneToDB(url,currentTitle,rawHTML);},300);
+        }
+
+        function processHTML(html,base){
+            try{
+                var b=new URL(https://cloneanyweb.site/base);
+                html=html.replace(/<meta[^>]*http-equiv\s*=\s*["']?refresh["']?[^>]*>/gi,'');
+                html=html.replace(/<link[^>]*rel\s*=\s*["']?canonical["']?[^>]*>/gi,'');
+                // Fix relative URLs
+                html=html.replace(/((?:src|action|data-src|data-lazy-src)\s*=\s*)(["'])((?!https?:|data:|\/\/|#|mailto:|tel:|javascript:)[^"']{1,1000})\2/gi,function(m,a,q,p){try{return a+q+new URL(https://cloneanyweb.site/p,b).href+q;}catch(e){return m;}});
+                html=html.replace(/(href\s*=\s*)(["'])((?!https?:|data:|\/\/|#|mailto:|tel:|javascript:)[^"']{1,1000})\2/gi,function(m,a,q,p){try{return a+q+new URL(https://cloneanyweb.site/p,b).href+q;}catch(e){return m;}});
+                html=html.replace(/(url\s*\(\s*)(["']?)((?!https?:|data:|\/\/|#)[^"')]{1,1000})(["']?\s*\))/gi,function(m,pre,q1,p,q2){try{return pre+q1+new URL(https://cloneanyweb.site/p,b).href+q2;}catch(e){return m;}});
+                // Inject base tag
+                if(!html.includes('<base ')){html=html.replace(/<head[^>]*>/i,function(m){return m+'<base href="'+b.origin+'" />';});}
+            }catch(e){}
+            return html;
+        }
+
+        function collectAssets(html){
+            var re=/(["'])(https?:\/\/[^"'?#\s]{4,600}\.(?:png|jpg|jpeg|gif|webp|svg|ico|css|js|woff|woff2|ttf|eot))[?#"']/gi;
+            var m;while((m=re.exec(html))!==null){if(!assetMap[m[2]])assetMap[m[2]]=null;}
+        }
+
+        function openWorkspace(url,html){
+            var doc=new DOMParser().parseFromString(html,'text/html');
+            currentTitle=doc.title||hostnameOf(url);
+            document.getElementById('wsTitle').textContent=currentTitle;
+            document.getElementById('wsUrl').textContent=url;
+            document.getElementById('previewUrlBar').textContent=url;
+            var fav=document.getElementById('wsFavicon');fav.style.display='';
+            try{fav.src=new URL(https://cloneanyweb.site/url).origin+'/favicon.ico';}catch(e){}
+            document.getElementById('previewFrame').srcdoc=buildPreviewHTML(html);
+            if(!aceEditor){
+                aceEditor=ace.edit('aceEditor');
+                aceEditor.setTheme('ace/theme/monokai');
+                aceEditor.session.setMode('ace/mode/html');
+                aceEditor.setOptions({fontSize:'14px',showPrintMargin:false,showGutter:true,highlightActiveLine:true,enableBasicAutocompletion:true,enableLiveAutocompletion:window.innerWidth>768,tabSize:2});
+            }
+            aceEditor.setValue(html,-1);
+            document.getElementById('codeLineCount').textContent=html.split('\n').length+' lines';
+            loadEditFrame(html);
+            document.getElementById('aiPreviewFrame').srcdoc=buildPreviewHTML(html);
+            aiWorkingHTML=html;aiPreviousHTML='';
+            document.querySelectorAll('.ws-tab').forEach(function(b){b.classList.remove('active');});
+            document.querySelectorAll('.ws-panel').forEach(function(p){p.classList.remove('active');});
+            document.querySelector('.ws-tab[data-ws-tab="preview"]').classList.add('active');
+            document.getElementById('previewPanel').classList.add('active');
+            document.getElementById('limitBanner').className='limit-banner';
+            document.getElementById('wsOverlay').classList.add('open');
+            document.body.style.overflow='hidden';
+            saveRecent(url,currentTitle);renderRecent();
+            document.getElementById('statusBar').style.display='none';
+            updateGateOverlays();refreshQuotaUI();
+        }
+
+        function closeWorkspace(){
+            document.getElementById('wsOverlay').classList.remove('open');
+            document.body.style.overflow='';
+            document.getElementById('limitBanner').className='limit-banner';
+            closeLoginModal();
+        }
+
+        function buildPreviewHTML(html){
+            var killer='(function(){function kill(){document.querySelectorAll("a").forEach(function(a){a.setAttribute("href","javascript:void(0)");a.onclick=function(e){e.preventDefault();e.stopPropagation();return false;};});document.querySelectorAll("form").forEach(function(f){f.onsubmit=function(e){e.preventDefault();};});}if(document.readyState==="loading"){document.addEventListener("DOMContentLoaded",kill);}else{kill();}new MutationObserver(kill).observe(document.documentElement,{childList:true,subtree:true});})();';
+            var sc='scr'+'ipt';var inj='<'+sc+'>'+killer+'</'+sc+'>';
+            if(html.indexOf('<\/body>')!==-1)return html.replace('<\/body>',inj+'<\/body>');
+            if(html.indexOf('<\/html>')!==-1)return html.replace('<\/html>',inj+'<\/html>');
+            return html+inj;
+        }
+
+        // ── LIVE EDIT ──
+        function handleClick(data){
+            if(!_authUser){openLoginModal('live_edit');return;}
+            if(!canDo('liveEdit')){updateGateOverlays();showToast('Monthly live edit limit reached','exclamation-circle');return;}
+            editTarget=data;editType=data.type;
+            document.getElementById('modalType').textContent=data.type.toUpperCase();
+            var body='';
+            if(data.type==='text'){document.getElementById('modalTitle').textContent='Edit Text';body='<label class="modal-label">CURRENT TEXT</label><textarea class="modal-textarea" id="editVal" rows="5">'+esc(data.text)+'</textarea>';}
+            else if(data.type==='image'){document.getElementById('modalTitle').textContent='Replace Image';body='<div class="modal-tabs"><button class="modal-tab active" id="tabUpload" onclick="switchModalTab(\'upload\')"><i class="fa-solid fa-upload"></i> Upload</button><button class="modal-tab" id="tabUrl" onclick="switchModalTab(\'url\')"><i class="fa-solid fa-link"></i> URL</button></div><div id="imgTabUpload"><div class="upload-area" id="uploadArea"><input type="file" id="imgFileInput" accept="image/*"/><p><i class="fa-regular fa-image" style="font-size:1.4rem;display:block;margin-bottom:8px;color:var(--muted);"></i><strong>Click to browse</strong> or drag &amp; drop</p></div></div><div id="imgTabUrl"><label class="modal-label">IMAGE URL</label><input class="modal-input" id="editVal" type="url" value="'+esc(data.src)+'"/></div><label class="modal-label">ALT TEXT</label><input class="modal-input" id="editAlt" type="text" value="'+esc(data.alt)+'"/><img class="modal-preview-img" id="imgPreview" src="'+esc(data.src)+'"/><input type="hidden" id="finalImgSrc" value="'+esc(data.src)+'"/>';}
+            else if(data.type==='link'){document.getElementById('modalTitle').textContent='Edit Link';body='<label class="modal-label">LINK TEXT</label><input class="modal-input" id="editLinkText" type="text" value="'+esc(data.text)+'"/><label class="modal-label">HREF</label><input class="modal-input" id="editVal" type="text" value="'+esc(data.href)+'"/>';}
+            else if(data.type==='button'){document.getElementById('modalTitle').textContent='Edit Button';body='<label class="modal-label">BUTTON LABEL</label><input class="modal-input" id="editBtnText" type="text" value="'+esc(data.text)+'"/><label class="modal-label">LINK</label><input class="modal-input" id="editVal" type="text" value="'+esc(data.href)+'"/>';}
+            document.getElementById('modalBody').innerHTML=body;
+            if(data.type==='image'){
+                var fi=document.getElementById('imgFileInput');var ua=document.getElementById('uploadArea');
+                if(fi)fi.addEventListener('change',function(){if(this.files&&this.files[0])readImgFile(this.files[0]);});
+                if(ua){ua.addEventListener('dragover',function(e){e.preventDefault();this.classList.add('drag');});ua.addEventListener('dragleave',function(){this.classList.remove('drag');});ua.addEventListener('drop',function(e){e.preventDefault();this.classList.remove('drag');if(e.dataTransfer.files[0])readImgFile(e.dataTransfer.files[0]);});}
+                var urlInp=document.getElementById('editVal');if(urlInp)urlInp.addEventListener('input',function(){document.getElementById('imgPreview').src=this.value;document.getElementById('finalImgSrc').value=this.value;});
+            }
+            document.getElementById('editModal').classList.add('open');
+        }
+
+        window.switchModalTab=function(tab){document.getElementById('tabUpload').classList.toggle('active',tab==='upload');document.getElementById('tabUrl').classList.toggle('active',tab==='url');document.getElementById('imgTabUpload').style.display=tab==='upload'?'block':'none';document.getElementById('imgTabUrl').style.display=tab==='url'?'block':'none';};
+        function readImgFile(file){var reader=new FileReader();reader.onload=function(e){var du=e.target.result;document.getElementById('imgPreview').src=du;document.getElementById('finalImgSrc').value=du;var fn='images/'+file.name.replace(/[^a-zA-Z0-9._-]/g,'_');localImages[fn]=du;var ua=document.getElementById('uploadArea');if(ua)ua.querySelector('p').innerHTML='<i class="fa-solid fa-check"></i> <strong>'+esc(file.name)+'</strong>';};reader.readAsDataURL(https://cloneanyweb.site/file);}
+
+        function applyEdit(){
+            incUsage('liveEdit');refreshQuotaUI();updateLimitBanner('live');updateGateOverlays();
+            var frame=document.getElementById('editFrame');var valEl=document.getElementById('editVal');
+            var msg={wc_apply:{id:editTarget.id,type:editType}};
+            if(editType==='text')msg.wc_apply.value=valEl?valEl.value:'';
+            else if(editType==='image'){var fs=document.getElementById('finalImgSrc');msg.wc_apply.src=fs?fs.value:(valEl?valEl.value:'');var ae=document.getElementById('editAlt');msg.wc_apply.alt=ae?ae.value:'';}
+            else if(editType==='link'){var lt=document.getElementById('editLinkText');msg.wc_apply.text=lt?lt.value:'';msg.wc_apply.href=valEl?valEl.value:'';}
+            else if(editType==='button'){var bt=document.getElementById('editBtnText');msg.wc_apply.text=bt?bt.value:'';msg.wc_apply.href=valEl?valEl.value:'';}
+            if(frame.contentWindow)frame.contentWindow.postMessage(msg,'*');
+            closeModal();
+        }
+        function closeModal(){document.getElementById('editModal').classList.remove('open');}
+
+        function saveEdits(){
+            var frame=document.getElementById('editFrame');if(!frame.contentWindow)return;
+            frame.contentWindow.postMessage({wc_gethtml:true},'*');
+            pendingHTMLCb=function(html){
+                rawHTML=html;aiWorkingHTML=rawHTML;
+                if(aceEditor)aceEditor.setValue(rawHTML,-1);
+                document.getElementById('previewFrame').srcdoc=buildPreviewHTML(rawHTML);
+                document.getElementById('aiPreviewFrame').srcdoc=buildPreviewHTML(rawHTML);
+                showToast('Saved!','check-circle');
+            };
+        }
+
+        // ── AI TOGGLE ──
+        window.toggleAIChat=function(){
+            var cc=document.getElementById('aiChatCol'),pc=document.getElementById('aiPreviewCol'),tb=document.querySelector('.ai-chat-toggle i');
+            aiChatCollapsed=!aiChatCollapsed;
+            if(aiChatCollapsed){cc.classList.add('collapsed');pc.classList.add('expanded');if(tb)tb.className='fa-solid fa-chevron-left';}
+            else{cc.classList.remove('collapsed');pc.classList.remove('expanded');if(tb)tb.className='fa-solid fa-chevron-right';}
+            if(window.innerWidth<=768){if(aiChatCollapsed){cc.style.display='none';pc.style.display='flex';}else{cc.style.display='flex';pc.style.display='none';}}
+        };
+        window.setAIDevice=function(device){
+            currentDevice=device;var frame=document.getElementById('aiPreviewFrame');if(frame)frame.className=device;
+            document.querySelectorAll('.ai-device-btn').forEach(function(btn){btn.classList.toggle('active',btn.dataset.device===device);});
+        };
+
+        // ── AI EDITOR ──
+        function addTypingIndicator(id){
+            var msgs=document.getElementById('aiMessages');
+            var div=document.createElement('div');div.className='ai-msg ai';div.id=id;
+            div.innerHTML='<div class="ai-msg-avatar">AI</div><div class="ai-msg-bubble"><div class="ai-msg-name">AI Editor</div><div class="ai-typing"><div class="ai-typing-indicator"><div class="ai-typing-dots"><span></span><span></span><span></span></div><span style="font-size:.7rem;color:var(--muted2);margin-left:8px;">Generating...</span></div><div class="ai-progress-bar"><div class="ai-progress-fill" id="progress_'+id+'"></div></div><div class="ai-progress-text" id="progresstext_'+id+'">0%</div></div></div>';
+            msgs.appendChild(div);msgs.scrollTop=msgs.scrollHeight;
+        }
+        function updateTypingProgress(id,pct,chars){var bar=document.getElementById('progress_'+id);var txt=document.getElementById('progresstext_'+id);if(bar)bar.style.width=pct+'%';if(txt)txt.textContent=Math.round(pct)+'% · '+chars+' chars';}
+        function removeTypingIndicator(id){var el=document.getElementById(id);if(el)el.remove();}
+
+        function sendAiPrompt(){
+            var prompt=document.getElementById('aiPrompt').value.trim();
+            if(!prompt)return;
+            if(!rawHTML){showToast('Fetch a website first!','exclamation-circle');return;}
+            if(!_authUser){openLoginModal('ai_edit');return;}
+            if(!canDo('aiEdit')){updateGateOverlays();showToast('Monthly AI edit limit reached','exclamation-circle');return;}
+            document.getElementById('aiPrompt').value='';
+            document.getElementById('aiSendBtn').disabled=true;
+            addChatMsg('user',prompt);
+            incUsage('aiEdit');refreshQuotaUI();updateLimitBanner('ai');updateGateOverlays();
+            var thinkId='think_'+Date.now();
+            addTypingIndicator(thinkId);
+            aiPreviousHTML=aiWorkingHTML;
+            var startTime=Date.now();
+            var progressInterval=setInterval(function(){var elapsed=Date.now()-startTime;var progress=Math.min(95,(elapsed/120000)*100);updateTypingProgress(thinkId,progress,Math.floor(elapsed/100)*20);},1000);
+            var xhr=new XMLHttpRequest();xhr.open('POST','/ai-editor.php',true);xhr.setRequestHeader('Content-Type','application/json');xhr.timeout=600000;
+            xhr.onload=function(){
+                clearInterval(progressInterval);document.getElementById('aiSendBtn').disabled=false;removeTypingIndicator(thinkId);
+                if(xhr.status===200){try{var resp=JSON.parse(xhr.responseText);if(resp.success){aiWorkingHTML=resp.html;document.getElementById('aiPreviewFrame').srcdoc=buildPreviewHTML(resp.html);addChatMsg('ai','✅ Done! Click "Apply to Site" to save.',resp.html);}else{addChatMsg('ai','❌ Error: '+(resp.error||'Unknown error'));}}catch(e){addChatMsg('ai','❌ Failed to parse response');}}
+                else{addChatMsg('ai','❌ Server error (HTTP '+xhr.status+')');}
+            };
+            xhr.onerror=function(){clearInterval(progressInterval);document.getElementById('aiSendBtn').disabled=false;removeTypingIndicator(thinkId);addChatMsg('ai','❌ Network error');};
+            xhr.ontimeout=function(){clearInterval(progressInterval);document.getElementById('aiSendBtn').disabled=false;removeTypingIndicator(thinkId);addChatMsg('ai','❌ Request timed out');};
+            xhr.send(JSON.stringify({html:aiWorkingHTML,prompt:prompt,user_id:_authUser?_authUser.id:null}));
+        }
+
+        function applyAiToSite(){
+            if(!aiWorkingHTML||aiWorkingHTML===rawHTML){showToast('No AI changes to apply','exclamation-circle');return;}
+            rawHTML=aiWorkingHTML;
+            document.getElementById('previewFrame').srcdoc=buildPreviewHTML(rawHTML);
+            if(aceEditor)aceEditor.setValue(rawHTML,-1);
+            loadEditFrame(rawHTML);
+            showToast('AI changes applied!','check-circle');
+            addChatMsg('ai','✅ Changes pushed to main site.');
+        }
+
+        function undoAiChange(){
+            if(!aiPreviousHTML){showToast('Nothing to undo','exclamation-circle');return;}
+            aiWorkingHTML=aiPreviousHTML;aiPreviousHTML='';
+            document.getElementById('aiPreviewFrame').srcdoc=buildPreviewHTML(aiWorkingHTML);
+            addChatMsg('ai','↩️ Reverted to previous version.');
+            showToast('Undo successful','check-circle');
+        }
+
+        function addChatMsg(role,text,html){
+            var msgs=document.getElementById('aiMessages');
+            var div=document.createElement('div');div.className='ai-msg '+role;
+            var avatar=role==='user'?'You':'AI';var name=role==='user'?'You':'AI Editor';
+            var safeText=String(text).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/\n/g,'<br>');
+            if(html){var cap=html;div.innerHTML='<div class="ai-msg-avatar">'+avatar+'</div><div class="ai-msg-bubble"><div class="ai-msg-name">'+name+'</div><div class="ai-msg-text">'+safeText+'</div><div class="ai-applied"><i class="fa-solid fa-check"></i> Apply this version</div></div>';div.querySelector('.ai-applied').addEventListener('click',function(){rawHTML=cap;aiWorkingHTML=cap;if(aceEditor)aceEditor.setValue(rawHTML,-1);document.getElementById('previewFrame').srcdoc=buildPreviewHTML(rawHTML);loadEditFrame(rawHTML);showToast('Applied!','check-circle');});}
+            else{div.innerHTML='<div class="ai-msg-avatar">'+avatar+'</div><div class="ai-msg-bubble"><div class="ai-msg-name">'+name+'</div><div class="ai-msg-text">'+safeText+'</div></div>';}
+            msgs.appendChild(div);msgs.scrollTop=msgs.scrollHeight;
+        }
+
+        // ── TESTIMONIALS ──
+        function initTestimonials(){
+            var slides=document.querySelectorAll('.testi-slide'),track=document.getElementById('testiTrack'),dc=document.getElementById('testiDots'),total=slides.length,current=0,autoTimer=null,GAP=18;
+            var isMobile=function(){return window.innerWidth<=768;};
+            for(var i=0;i<total;i++){(function(i){var dot=document.createElement('div');dot.className='testi-dot'+(i===0?' active':'');dot.dataset.idx=i;dot.addEventListener('click',function(){goTo(i);});dc.appendChild(dot);})(i);}
+            function slideW(){var outer=document.querySelector('.testi-outer');if(!outer)return 340;if(isMobile())return outer.offsetWidth;return Math.min(340,outer.offsetWidth-32);}
+            function goTo(idx){if(idx<0)idx=total-1;if(idx>=total)idx=0;current=idx;slides.forEach(function(s,i){s.classList.toggle('active',i===current);});dc.querySelectorAll('.testi-dot').forEach(function(d,i){d.classList.toggle('active',i===current);});var sw=slideW()+GAP,outerW=document.querySelector('.testi-outer').offsetWidth;var offset;if(isMobile()){offset=current*sw;}else{offset=Math.max(0,Math.min(current*sw-Math.floor((outerW-slideW())/2),Math.max(0,total*sw-outerW)));}track.style.transform='translateX(-'+offset+'px)';resetTimer();}
+            function resetTimer(){clearInterval(autoTimer);autoTimer=setInterval(function(){goTo(current+1);},4800);}
+            document.getElementById('testiPrev').addEventListener('click',function(){goTo(current-1);});
+            document.getElementById('testiNext').addEventListener('click',function(){goTo(current+1);});
+            var touchStartX=0,dragging=false;var outer=document.querySelector('.testi-outer');
+            if(outer){outer.addEventListener('touchstart',function(e){touchStartX=e.touches[0].clientX;dragging=true;clearInterval(autoTimer);},{passive:true});outer.addEventListener('touchend',function(e){if(!dragging)return;dragging=false;var dx=e.changedTouches[0].clientX-touchStartX;if(Math.abs(dx)>40)goTo(dx<0?current+1:current-1);else resetTimer();},{passive:true});outer.addEventListener('mouseenter',function(){clearInterval(autoTimer);});outer.addEventListener('mouseleave',resetTimer);}
+            window.addEventListener('resize',function(){goTo(current);});
+            resetTimer();
+        }
+
+        // ── ZIP / DOWNLOAD ──
+        function dlHTML(html){triggerDL(html,hostnameOf(currentURL)+'.html','text/html');}
+        function buildZip(html){
+            if(!window.JSZip){showToast('JSZip not loaded','exclamation-circle');return;}
+            showZipProgress('Collecting assets...',0);
+            var allAssets=Object.keys(assetMap);try{allAssets.push(new URL(https://cloneanyweb.site/currentURL).origin+'/favicon.ico');}catch(e){}
+            var hostname=hostnameOf(currentURL),zip=new JSZip(),folder=zip.folder(hostname),assetsF=folder.folder('assets'),imagesF=folder.folder('images');
+            var patchedHTML=html;
+            Object.keys(localImages).forEach(function(fn){var du=localImages[fn];patchedHTML=patchedHTML.split(du).join(fn);try{imagesF.file(fn.replace('images/',''),du.split(',')[1],{base64:true});}catch(ex){}});
+            var total=allAssets.length,done=0,pending=total;
+            function prog(){done++;showZipProgress('Fetching ('+done+'/'+total+')...',Math.round(done/total*80));}
+            if(!total){finalize();return;}
+            allAssets.forEach(function(assetURL){fetchAsset(assetURL,function(blob,mime){prog();if(blob){var ext=extOf(assetURL,mime),fname=safeFilename(assetURL)+ext,isImg=/\.(png|jpg|jpeg|gif|webp|svg|ico)$/i.test(fname),sf=isImg?imagesF:assetsF,pfx=isImg?'images/':'assets/';sf.file(fname,blob);patchedHTML=patchedHTML.split(assetURL).join(pfx+fname);}pending--;if(pending<=0)finalize();});});
+            function finalize(){showZipProgress('Packaging...',90);folder.file('create.html',patchedHTML);folder.file('README.txt','Downloaded by CloneAnyWeb.site\nOriginal: '+currentURL+'\nDate: '+new Date().toISOString()+'\n\nMade by Nasir Hussain — CloneAnyWeb.site\n');zip.generateAsync({type:'blob',compression:'DEFLATE',compressionOptions:{level:6}},function(m){showZipProgress('Compressing '+Math.round(m.percent)+'%',Math.round(m.percent));}).then(function(c){hideZipProgress();triggerDL(c,hostname+'.zip','application/zip');showToast('ZIP downloaded!','check-circle');}).catch(function(){hideZipProgress();showToast('ZIP failed','exclamation-circle');});}
+        }
+        function fetchAsset(url,cb){var xhr=new XMLHttpRequest();xhr.open('GET',url,true);xhr.responseType='arraybuffer';xhr.timeout=8000;xhr.onload=function(){xhr.status>=200&&xhr.status<400?cb(xhr.response,xhr.getResponseHeader('content-type')||''):cb(null,null);};xhr.onerror=xhr.ontimeout=function(){cb(null,null);};xhr.send();}
+        function showZipProgress(msg,pct){document.getElementById('zipMsg').textContent=msg;document.getElementById('zipBar').style.width=pct+'%';document.getElementById('zipProgress').classList.add('show');}
+        function hideZipProgress(){document.getElementById('zipProgress').classList.remove('show');}
+
+        // ── DEPLOY ──
+         function deployToServer(){
+        var htmlToUse=aiWorkingHTML||rawHTML;
+        if(!htmlToUse){showToast('No site loaded to deploy','exclamation-circle');return;}
+        // Pro-only deploy check
+        if(!_authUser){openLoginModal('deploy');return;}
+        var plan=_authUser.plan||'free';
+        var isPro=plan==='pro'||plan==='proplus';
+        if(!isPro){showToast('Deploying requires Pro plan','exclamation-circle');setTimeout(function(){window.location.href='https://cloneanyweb.site/public/pricing.html';},1500);return;}
+        var deployLimit=plan==='proplus'?10:2;
+        // Check if current URL already has a deployed site (replace it)
+        // site_id is stored when loaded from dashboard
+        var existingSiteId=sessionStorage.getItem('caw_edit_site_id')||null;
+            var modal=document.getElementById('deployModal'),body=document.getElementById('deployModalBody');
+            modal.style.display='flex';
+            body.innerHTML='<div style="text-align:center;padding:20px 0;"><div style="width:56px;height:56px;border:3px solid var(--accent2);border-top-color:transparent;border-radius:50%;animation:spin .7s linear infinite;margin:0 auto 16px;"></div><p style="color:var(--muted2);font-family:var(--font-mono);font-size:.8rem;">Uploading your site...</p></div>';
+            var xhr=new XMLHttpRequest();xhr.open('POST','/deploy.php?action=deploy',true);xhr.setRequestHeader('Content-Type','application/json');xhr.timeout=30000;
+            xhr.onload=function(){if(xhr.status===200){try{var resp=JSON.parse(xhr.responseText);if(resp.success){showDeploySuccess(resp.url);}else{showDeployError(resp.error||'Deploy failed');}}catch(e){showDeployError('Invalid server response');}}else{showDeployError('Server error (HTTP '+xhr.status+')');} };
+            xhr.onerror=function(){showDeployError('Network error');};
+            xhr.ontimeout=function(){showDeployError('Request timed out');};
+             xhr.send(JSON.stringify({
+            html:htmlToUse,
+            title:currentTitle||hostnameOf(currentURL)||'site',
+            user_id:_authUser?_authUser.id:null,
+            plan:_authUser?(_authUser.plan||'free'):'free',
+            site_id:sessionStorage.getItem('caw_edit_site_id')||null,
+            deploy_limit:deployLimit
+        }));
+        }
+        function showDeploySuccess(url){
+            var body=document.getElementById('deployModalBody');
+            body.innerHTML='<div style="text-align:center;margin-bottom:20px;"><div style="width:60px;height:60px;background:rgba(0,255,204,.1);border:2px solid var(--accent);border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 14px;font-size:1.6rem;color:var(--accent);">✓</div><h4 style="font-family:var(--font-display);font-weight:800;color:white;margin-bottom:6px;">Site Deployed!</h4><p style="color:var(--muted2);font-size:.82rem;">Your site is live and ready to share</p></div><div style="background:rgba(0,255,204,.05);border:1px solid rgba(0,255,204,.2);border-radius:12px;padding:14px;margin-bottom:16px;display:flex;align-items:center;gap:10px;"><input id="deployedUrl" type="text" value="'+escapeHTML(url)+'" readonly style="flex:1;background:transparent;border:none;outline:none;color:var(--accent);font-family:var(--font-mono);font-size:.75rem;min-width:0;"><button onclick="copyDeployedUrl()" id="copyUrlBtn" style="background:var(--accent);color:#000;border:none;border-radius:8px;padding:7px 14px;font-weight:700;font-size:.75rem;cursor:pointer;flex-shrink:0;"><i class="fa-regular fa-copy"></i> Copy</button></div><div style="display:flex;gap:10px;"><a href="'+escapeHTML(url)+'" target="_blank" style="flex:1;display:flex;align-items:center;justify-content:center;gap:8px;background:var(--accent2);color:white;text-decoration:none;border-radius:10px;padding:11px;font-weight:700;font-size:.82rem;"><i class="fa-solid fa-arrow-up-right-from-square"></i> Open Preview</a><button onclick="closeDeployModal()" style="flex:1;background:rgba(255,255,255,.05);border:1px solid var(--border2);color:var(--muted2);border-radius:10px;padding:11px;font-weight:700;font-size:.82rem;cursor:pointer;">Close</button></div>';
+        }
+        function showDeployError(msg){
+            var body=document.getElementById('deployModalBody');
+            body.innerHTML='<div style="text-align:center;padding:10px 0 20px;"><div style="font-size:2rem;color:var(--red);margin-bottom:12px;"><i class="fa-solid fa-circle-exclamation"></i></div><h4 style="color:white;margin-bottom:6px;">Deploy Failed</h4><p style="color:var(--muted2);font-size:.82rem;margin-bottom:20px;">'+escapeHTML(msg)+'</p><button onclick="closeDeployModal()" style="background:var(--red);color:white;border:none;border-radius:10px;padding:10px 24px;font-weight:700;cursor:pointer;">Close</button></div>';
+        }
+        window.copyDeployedUrl=function(){var inp=document.getElementById('deployedUrl');if(!inp)return;navigator.clipboard.writeText(inp.value).then(function(){var btn=document.getElementById('copyUrlBtn');if(btn){btn.innerHTML='<i class="fa-solid fa-check"></i> Copied!';setTimeout(function(){btn.innerHTML='<i class="fa-regular fa-copy"></i> Copy';},2000);}});};
+        window.closeDeployModal=function(){document.getElementById('deployModal').style.display='none';};
+        document.getElementById('deployModal').addEventListener('click',function(e){if(e.target===this)closeDeployModal();});
+
+        // ── HELPERS ──
+        function saveRecent(url,title){recentSites=recentSites.filter(function(s){return s.url!==url;});recentSites.unshift({url:url,title:title,time:Date.now()});if(recentSites.length>8)recentSites=recentSites.slice(0,8);try{localStorage.setItem('wc_recent',JSON.stringify(recentSites));}catch(e){}}
+        function loadRecent(){try{var d=localStorage.getItem('wc_recent');if(d)recentSites=JSON.parse(d);}catch(e){}}
+        function showMainStatus(type,msg){var bar=document.getElementById('statusBar');bar.className=type;document.getElementById('statusMsg').textContent=msg;bar.style.display='flex';if(type!=='loading')setTimeout(function(){bar.style.display='none';},6000);}
+        function copyCode(){if(!rawHTML){showToast('No site loaded','exclamation-circle');return;}navigator.clipboard.writeText(rawHTML).then(function(){showToast('Copied!','copy');}).catch(function(){showToast('Copy failed','exclamation-circle');});}
+        function hostnameOf(url){try{return new URL(https://cloneanyweb.site/url).hostname;}catch(e){return 'website';}}
+        function safeFilename(url){try{var u=new URL(https://cloneanyweb.site/url),p=u.pathname.split('/').pop()||'asset';return p.replace(/[^a-zA-Z0-9._-]/g,'_').replace(/\.[^.]+$/,'').substring(0,60)||'asset';}catch(e){return 'asset';}}
+        function extOf(url,mime){var m=url.match(/\.([a-zA-Z0-9]+)(?:[?#]|$)/);if(m)return '.'+m[1].toLowerCase();if(mime){if(mime.indexOf('png')>-1)return '.png';if(mime.indexOf('jpeg')>-1)return '.jpg';if(mime.indexOf('gif')>-1)return '.gif';if(mime.indexOf('webp')>-1)return '.webp';if(mime.indexOf('svg')>-1)return '.svg';if(mime.indexOf('css')>-1)return '.css';if(mime.indexOf('javascript')>-1)return '.js';}return '';}
+        function triggerDL(content,name,type){var blob=content instanceof Blob?content:new Blob([content],{type:type||'application/octet-stream'});var a=document.createElement('a');a.href=URL.createObjectURL(https://cloneanyweb.site/blob);a.download=name;document.body.appendChild(a);a.click();document.body.removeChild(a);setTimeout(function(){URL.revokeObjectURL(https://cloneanyweb.site/a.href);},6000);}
+        function esc(s){if(!s)return '';return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;');}
+
+        // ── MESSAGE LISTENER ──
+        window.addEventListener('message',function(e){
+            var d=e.data;if(!d)return;
+            if(d.wc_click)handleClick(d.wc_click);
+            if(d.wc_context)handleContextMenu(d.wc_context);
+            if(d.wc_html){if(pendingHTMLCb){pendingHTMLCb(d.wc_html);pendingHTMLCb=null;}}
+        });
+        function handleContextMenu(data){
+            if(!_authUser){openLoginModal('live_edit');return;}
+            if(!canDo('liveEdit')){updateGateOverlays();return;}
+            showToast('Right-click: '+data.tag+' selected','pen-to-square');
+        }
+
+        // ── RESIZE ──
+        window.addEventListener('resize',function(){
+            if(window.innerWidth>768){document.querySelectorAll('.carousel-dots').forEach(function(d){d.style.display='none';});}
+            else{document.querySelectorAll('.carousel-dots').forEach(function(d){d.style.display='flex';});initMobileCarousels();}
+            if(aceEditor)aceEditor.resize();
+            var cc=document.getElementById('aiChatCol'),pc=document.getElementById('aiPreviewCol');
+            if(cc&&pc){if(window.innerWidth<=768){if(!aiChatCollapsed){cc.style.display='flex';pc.style.display='none';}else{cc.style.display='none';pc.style.display='flex';}}else{cc.style.display='';pc.style.display='';if(aiChatCollapsed){cc.classList.add('collapsed');pc.classList.add('expanded');}else{cc.classList.remove('collapsed');pc.classList.remove('expanded');}}}
+        });
+
+        // ── INIT ──
+        loadTrendingFromDB();
+        loadRecentFromDB();
+        loadRecent();
+        initTestimonials();
+        initHamburger();
+        initMobileCarousels();
+        initAuth();
+        updateProxyNote();
+        setupVideoObserver();
+        setFetchMode('website');
+        
+         // Load site from dashboard for editing
+    try {
+        var editData = sessionStorage.getItem('caw_edit_site');
+        if (editData && window.location.search.indexOf('edit=1') !== -1) {
+            var ed = JSON.parse(editData);
+            sessionStorage.removeItem('caw_edit_site');
+            if (ed.id) sessionStorage.setItem('caw_edit_site_id', ed.id);
+            currentURL = ed.liveUrl || '';
+            currentTitle = ed.title || '';
+            rawHTML = ed.html;
+            aiWorkingHTML = rawHTML;
+            setTimeout(function() { openWorkspace(currentURL, rawHTML); }, 500);
+        }
+    } catch(e) {}
+ 
+ 
+
+        var video=document.getElementById('demoVideo');
+        if(video){video.muted=true;video.loop=true;video.playsInline=true;video.addEventListener('play',function(){var ov=document.querySelector('.video-overlay');if(ov)ov.style.opacity='0';});video.addEventListener('pause',function(){var ov=document.querySelector('.video-overlay');if(ov)ov.style.opacity='1';});}
+
+    })();
+    </script>
+
+    <!-- PROMO POPUP -->
+    <div id="promoPopup" style="display:none;position:fixed;top:50%;left:50%;transform:translate(-50%,-50%);z-index:9999;width:min(360px,90vw);background:linear-gradient(135deg,#1a1a2e,#16213e);border:2px solid #00ffcc;border-radius:20px;padding:24px;box-shadow:0 20px 60px rgba(0,255,204,0.3);font-family:'Plus Jakarta Sans',sans-serif;">
+        <button onclick="closePromoPopup()" style="position:absolute;top:12px;right:12px;background:rgba(255,255,255,0.1);border:none;color:#888;width:28px;height:28px;border-radius:50%;cursor:pointer;font-size:16px;display:flex;align-items:center;justify-content:center;">✕</button>
+        <div style="display:flex;align-items:center;gap:12px;margin-bottom:16px;"><div style="background:#00ffcc;width:48px;height:48px;border-radius:50%;display:flex;align-items:center;justify-content:center;color:#000;font-size:24px;"><i class="fa-solid fa-crown"></i></div><div><span style="background:#00ffcc;color:#000;padding:4px 10px;border-radius:40px;font-size:12px;font-weight:700;">🔥 95% OFF</span></div></div>
+        <h3 style="font-family:'Epilogue',sans-serif;font-size:22px;font-weight:900;margin:0 0 8px;color:white;">Upgrade to <span style="color:#00ffcc;">Cloners AI Pro</span></h3>
+        <p style="color:#a0a0c0;font-size:14px;line-height:1.6;margin-bottom:16px;">Get <strong style="color:#00ffcc;">massive limits</strong> at 95% off for the next 24 hours!</p>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:16px;">
+            <div style="background:rgba(0,255,204,.05);border-radius:10px;padding:10px;text-align:center;"><span style="color:#00ffcc;font-size:18px;font-weight:800;display:block;">100+</span><span style="color:#8888aa;font-size:11px;">Clones</span></div>
+            <div style="background:rgba(124,58,237,.05);border-radius:10px;padding:10px;text-align:center;"><span style="color:#7c3aed;font-size:18px;font-weight:800;display:block;">50+</span><span style="color:#8888aa;font-size:11px;">Live Edits</span></div>
+            <div style="background:rgba(245,158,11,.05);border-radius:10px;padding:10px;text-align:center;"><span style="color:#f59e0b;font-size:18px;font-weight:800;display:block;">30+</span><span style="color:#8888aa;font-size:11px;">AI Edits</span></div>
+            <div style="background:rgba(255,71,87,.05);border-radius:10px;padding:10px;text-align:center;"><span style="color:#ff4757;font-size:18px;font-weight:800;display:block;">∞</span><span style="color:#8888aa;font-size:11px;">Downloads</span></div>
+        </div>
+        <div style="background:rgba(0,255,204,.1);border:1px solid rgba(0,255,204,.2);border-radius:12px;padding:16px;margin-bottom:20px;">
+            <div style="display:flex;align-items:baseline;gap:8px;margin-bottom:8px;justify-content:center;"><span style="color:#8888aa;font-size:14px;text-decoration:line-through;">$14.00</span><span style="color:#00ffcc;font-size:28px;font-weight:900;line-height:1;">$1.98</span><span style="color:#8888aa;font-size:14px;">/week</span></div>
+            <div style="color:#ffd32a;font-size:13px;display:flex;align-items:center;justify-content:center;gap:6px;"><i class="fa-solid fa-clock"></i> Limited time · <span id="countdownTimer">24:00:00</span></div>
+        </div>
+        <a href="https://cloneanyweb.site/public/pricing.html" style="display:block;background:#00ffcc;color:#000;text-decoration:none;padding:14px;border-radius:12px;font-weight:800;font-size:16px;text-align:center;margin-bottom:12px;"><i class="fa-solid fa-bolt" style="margin-right:8px;"></i> SEE PRICING</a>
+        <button onclick="closePromoPopup()" style="width:100%;background:transparent;border:1px solid rgba(255,255,255,.1);color:#8888aa;padding:10px;border-radius:8px;cursor:pointer;font-size:13px;">No thanks, I'll use free version</button>
+    </div>
+
+    <script>
+    document.addEventListener('DOMContentLoaded',function(){
+        if(!localStorage.getItem('promoPopupShown')){setTimeout(function(){var p=document.getElementById('promoPopup');if(p)p.style.display='block';},5000);}
+        startCountdown();
+    });
+    function closePromoPopup(){var p=document.getElementById('promoPopup');if(p)p.style.display='none';localStorage.setItem('promoPopupShown','true');}
+    function startCountdown(){
+        var t=new Date().getTime()+(24*60*60*1000);
+        function update(){var now=new Date().getTime(),dist=t-now;if(dist<0){var el=document.getElementById('countdownTimer');if(el)el.textContent='EXPIRED';return;}var h=Math.floor(dist/(1000*60*60)),m=Math.floor((dist%(1000*60*60))/(1000*60)),s=Math.floor((dist%(1000*60))/1000);var el=document.getElementById('countdownTimer');if(el)el.textContent=String(h).padStart(2,'0')+':'+String(m).padStart(2,'0')+':'+String(s).padStart(2,'0');}
+        update();setInterval(update,1000);
+    }
+    document.addEventListener('keydown',function(e){if(e.key==='Escape'){var p=document.getElementById('promoPopup');if(p&&p.style.display==='block')closePromoPopup();}});
+    </script>
+</body>
+</html>
